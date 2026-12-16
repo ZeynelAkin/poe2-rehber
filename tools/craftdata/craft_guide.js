@@ -160,3 +160,13 @@ module.exports.buildPicks = {
  pathfinder:[['Rune_of_the_Hunt','Septer','Yoldaşlar %30 artırılmış hasar']],
  smith:[['Greater_Rune_of_Leadership','Silah','Minyon fiziksel hasarının %10\'u ek yıldırım']]
 };
+module.exports.buildPicks.infiltrator = [
+ ['Essence_of_Hysteria','Bot','%30 hareket hızı: tuzak build\'inde şart'],
+ ['Greater_Iron_Rune','Tuzak silahı','%18 artırılmış fiziksel hasar'],
+ ['Greater_Body_Rune','Zırhlar','+75 can'],
+ ['Greater_Glacial_Rune','Zırhlar','Direnç açığını kapat (Çöl/Fırtına da aynı)'],
+ ['Greater_Essence_of_Grounding','Bot / zırh','Garanti yıldırım direnci ile nadir yap'],
+ ['Flesh_Catalyst','Yüzük / kolye','Can satırlarını güçlendiren kalite'],
+ ['Omen_of_Dextral_Exaltation','Her parça','Direnç sonekini garantile']
+];
+module.exports.noMinion = ['infiltrator'];

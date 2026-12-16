@@ -483,5 +483,98 @@
     4
    ]
   ]
+ },
+ "infiltrator": {
+  "cls": "Shadow",
+  "targets": [
+   [
+    "Nimble Hands",
+    0
+   ],
+   [
+    "Weak Points",
+    0
+   ],
+   [
+    "Concussive Attack",
+    1
+   ],
+   [
+    "Careful Planning",
+    1
+   ],
+   [
+    "Killer Instinct",
+    1
+   ],
+   [
+    "Engineering Enigma",
+    1
+   ],
+   [
+    "Specialty Sapper",
+    1
+   ],
+   [
+    "Catalytic Trigger",
+    1
+   ],
+   [
+    "From the Shadows",
+    1
+   ],
+   [
+    "Shadewalk",
+    1
+   ],
+   [
+    "Dizzying Sweep",
+    2
+   ],
+   [
+    "Devastating Devices",
+    2
+   ],
+   [
+    "Clever Construction",
+    2
+   ],
+   [
+    "Frantic Reach",
+    2
+   ],
+   [
+    "Blighted Barbs",
+    2
+   ],
+   [
+    "Thin Ice",
+    3
+   ],
+   [
+    "Heavy Frost",
+    3
+   ],
+   [
+    "Tenfold Attacks",
+    3
+   ],
+   [
+    "Stripped Defences",
+    3
+   ],
+   [
+    "Overexposure",
+    4
+   ],
+   [
+    "Blinding Strike",
+    4
+   ],
+   [
+    "Paralysed in Fear",
+    4
+   ]
+  ]
  }
 }

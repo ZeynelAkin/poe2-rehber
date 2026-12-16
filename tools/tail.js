@@ -1,4 +1,4 @@
-const ORDER=['lich','infernalist','spiritwalker','varashta','shaman','chayula','smith','tactician','pathfinder'];
+const ORDER=['lich','infernalist','spiritwalker','varashta','shaman','chayula','smith','tactician','pathfinder','infiltrator'];
 const GB=[['+ tüm minyon yetenek seviyesi',100],['% artan Ruh, + Ruh',85],['Can ve direnç',80],['Enerji Kalkanı',70],['Botta hareket hızı',60],['Kaos direnci',45]];
 const CHG=['Spektre ve evcil yaratıklarda büyü hasarı hatası düzeltildi: taş seviyesi 20\'de yaklaşık %55 daha az. Saldırı yapan spektre ve yaratıklar biraz telafi aldı.','Yeni "Ölümsüz" (Undead) minyon türü: Hiddetli Ruhlar, spektreler, Mezarından Çıkarma, tüm iskeletler, zombiler.','İskelet İzbandut Parçalayan Kükreme 3 sn (önce 8), %20 daha fazla hasar. Nişancı Gaz Oku 4 sn (önce 6). Buz Büyücüsü Buz Zırhı 6 sn (önce 12).','Cehennem Tazısı artık yoldaş değil, komut.','Diriltme: minyon 7.5 sn, yoldaş 15 sn.','Septerlerde minyon yetenek seviyesi artık önek (önce sonek).','Tüm karakterlere ücretsiz pasif sıfırlama verildi; 38 destek taşı serisi kaldırıldı.'];
 const PC=['#e8c26e','#ff8a5c','#e0564a','#e07bb5','#5fd0b8','#b07be0','#8fb4ff'];
@@ -30,7 +30,10 @@ chayula:{best:[['Bind Spectre','Kaos Fanatiği — ana hasar',['Wildshards II','
   plc:[['Act 1','Freythorn','Ruh Taşı → Savaş Sancağı'],['Act 2','Trial of the Sekhemas','1. yükseliş: Sağlam Plan'],['Act 3','Azak Bog','+30 Ruh'],['Act 3 sonu','Utzaal','Bombacı Vaal Muhafızı','Vaal Guard'],['Act 5','Blighted Crypt','+40 Ruh'],['Erken harita','Chaos Zealot','Kaos Fanatiği','Chaos Zealot']]},
  pathfinder:{best:[['Tame Beast','Gümüşyumruk / Zekoa — ana hasar',['Rage III','Rapid Attacks II']],['Wolf Pack','',["Tecrod's Revenge"]],['Sniper\'s Mark','',[]],['Despair','',[]],['Skeletal Cleric','',[]],['Convalescence','',[]]],
   uniq:['Tyranny\'s Grip','Trenchtimbre','Bones of Ullr'],
-  plc:[['Act 1','Freythorn','Ruh Taşı → Kurt Sürüsü'],['Act 2','Trial of the Sekhemas','1. yükseliş: Yol Arayıcı'],['Act 3','Jungle Ruins','Kudretli Gümüşyumruk\'u evcilleştir','Mighty Silverfist'],['Act 3','Azak Bog','+30 Ruh'],['Act 5','Blighted Crypt','+40 Ruh'],['Harita','Rupture','Ya da Nehir Kıyısı: Kafa Ezici Zekoa']]}
+  plc:[['Act 1','Freythorn','Ruh Taşı → Kurt Sürüsü'],['Act 2','Trial of the Sekhemas','1. yükseliş: Yol Arayıcı'],['Act 3','Jungle Ruins','Kudretli Gümüşyumruk\'u evcilleştir','Mighty Silverfist'],['Act 3','Azak Bog','+30 Ruh'],['Act 5','Blighted Crypt','+40 Ruh'],['Harita','Rupture','Ya da Nehir Kıyısı: Kafa Ezici Zekoa']]},
+ infiltrator:{best:[['Freezing Trap','Dondurma + ana temizleme',['Deep Freeze']],['Concussive Trap','Boss hasarı',['Cold Attunement']],['Cluster Trap','Endgame',['Contingency Plan']],['Shrapnel Trap','Dart Tuzakları',['Living Lightning II','Chain II','Fork']],['Null Trap','Temizleme',[]],['Frost Bomb','Maruziyet',[]],['Freezing Mark','',[]],['Detonate','',[]],['Shroud','Kaçış',['Conceal']],['Ghost Dance','Ruh',[]]],
+  uniq:['Goldrim','Foxshade','Nightwalker','Death Rush','Blackheart','Atsak\'s Sight'],
+  plc:[['Act 1','The Red Vale','Kil Tuzağı (tuzak silahı)'],['Act 1','The Red Vale','Paslı Kral: Sarsıcı Tuzak taşı','The Rust King'],['Act 2','Trial of the Sekhemas','1. yükseliş: Uzman Planlama'],['Act 3','Trial of Chaos','2. yükseliş: Lordun Labirenti'],['Act 4','—','Seviye 52: Boşluk Tuzağı ve Soğuk Uyumu'],['Endgame','—','3. ve 4. yükseliş: Maligaro\'nun Atölyesi, Büyük Soygun']]},
 };
 const $=id=>document.getElementById(id);
 let st={};try{st=JSON.parse(localStorage.getItem('poe2minion')||'{}')}catch(e){}
@@ -419,7 +422,7 @@ const ci=(s,sz)=>{const x=CRI[s];return x&&x.i?`<canvas class="ci" width="64" he
 const cnm=s=>{const x=CRI[s];return x?esc(x.tr):esc(s.replace(/_/g,' '))};
 function cbmp(k){let m=CBM.get(k);if(m===undefined){m=null;CBM.set(k,null);const s=CIC&&CIC[k];if(s){const u=Uint8Array.from(atob(s),c=>c.charCodeAt(0));createImageBitmap(new Blob([u],{type:'image/webp'})).then(b=>{CBM.set(k,b);if(!crq){crq=1;requestAnimationFrame(()=>{crq=0;cpaint()})}}).catch(()=>{})}}return m}
 function cpaint(root){if(!CIC)return;(root||$('craft')).querySelectorAll('canvas[data-cic]').forEach(c=>{const b=cbmp(c.dataset.cic);if(b){const g=c.getContext('2d');g.clearRect(0,0,64,64);g.drawImage(b,0,0,64,64);c.removeAttribute('data-cic')}})}
-function cRecFor(slot){for(const [re,id] of [[/kask|başlık/i,'r_helm'],[/septer|silah|değnek|asa|arbalet/i,'r_scep'],[/bot|ayakkab/i,'r_boots'],[/kolye|yüzük|takı|kemer/i,'r_amu'],[/gövde|zırh|eldiven|kalkan|odak/i,'r_des']])if(re.test(slot))return id;return''}
+function cRecFor(slot){const sh=typeof B!=="undefined"&&B[cur]&&B[cur].clsEn==="Shadow";if(sh){if(/silah|tuzak/i.test(slot))return "r_camp";if(/kask|başlık/i.test(slot))return ""}for(const [re,id] of [[/kask|başlık/i,'r_helm'],[/septer|silah|değnek|asa|arbalet/i,'r_scep'],[/bot|ayakkab/i,'r_boots'],[/kolye|yüzük|takı|kemer/i,'r_amu'],[/gövde|zırh|eldiven|kalkan|odak/i,'r_des']])if(re.test(slot))return id;return''}
 function renderCraftStatic(){
  $('cflow').innerHTML=CR.flow.map((f,i)=>`${i?'<span class="cfa">→</span>':''}<div class="cfs" data-cs="${f[0]}">${ci(f[0])}<div><b>${cnm(f[0])}</b><small>${esc(f[1])} → ${esc(f[2])}</small></div></div>`).join('');
  $('crules').innerHTML=CR.rules.map(r=>`<li>${esc(r)}</li>`).join('');
@@ -428,7 +431,7 @@ function renderCraftStatic(){
  $('ctabs').innerHTML=[['all','Tümü'],...CR.cats].map(c=>`<button role="tab" data-cc="${c[0]}" aria-selected="${c[0]===cCat}">${esc(c[1])} <small>${c[0]==='all'?CR.items.length:CR.items.filter(x=>x.c===c[0]).length}</small></button>`).join('');
 }
 function renderCraftPicks(){if(!CR)return;const b=B[cur];$('cpickt').textContent=(b?b.name+' için':'Bu build için')+' önerilen malzemeler';
- const L=[...(CR.buildPicks[cur]||[]),...CR.picks];$('cpicks').innerHTML=L.map(p=>`<div class="cpk" data-cs="${p[0]}">${ci(p[0])}<div><b>${cnm(p[0])}</b><small>${esc(p[1])} · ${esc(p[2])}</small></div></div>`).join('');cpaint($('cpicks'))}
+ const nmn=(CR.noMinion||[]).includes(cur);const L=[...(CR.buildPicks[cur]||[]),...(nmn?[]:CR.picks)];$('cpicks').innerHTML=L.map(p=>`<div class="cpk" data-cs="${p[0]}">${ci(p[0])}<div><b>${cnm(p[0])}</b><small>${esc(p[1])} · ${esc(p[2])}</small></div></div>`).join('');cpaint($('cpicks'))}
 function renderCraftGrid(){if(!CR)return;const q=$('cq').value.trim().toLocaleLowerCase('tr');const mo=$('cmin').checked;
  let L=CR.items.filter(x=>(cCat==='all'||q||x.c===cCat)&&(!mo||x.m)&&(!q||(x.tr+' '+x.en+' '+x.d.join(' ')+' '+x.t).toLocaleLowerCase('tr').includes(q)));
  L.sort((a,b)=>(b.t?1:0)-(a.t?1:0));
