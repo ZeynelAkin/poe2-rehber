@@ -170,3 +170,12 @@ module.exports.buildPicks.infiltrator = [
  ['Omen_of_Dextral_Exaltation','Her parça','Direnç sonekini garantile']
 ];
 module.exports.noMinion = ['infiltrator'];
+module.exports.buildPicks.assassin = [
+ ['Greater_Iron_Rune','Hançer','%18 artırılmış fiziksel hasar'],
+ ['Essence_of_Hysteria','Bot','%30 hareket hızı'],
+ ['Greater_Body_Rune','Zırhlar','+75 can'],
+ ['Greater_Glacial_Rune','Zırhlar','Direnç açığını kapat'],
+ ['Flesh_Catalyst','Yüzük / kolye','Can satırlarını güçlendiren kalite'],
+ ['Omen_of_Dextral_Exaltation','Her parça','Direnç/hız sonekini garantile']
+];
+module.exports.noMinion.push('assassin');

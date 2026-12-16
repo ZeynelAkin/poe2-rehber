@@ -576,5 +576,102 @@
     4
    ]
   ]
+ },
+ "assassin": {
+  "cls": "Shadow",
+  "targets": [
+   [
+    "Nimble Hands",
+    0
+   ],
+   [
+    "Weak Points",
+    0
+   ],
+   [
+    "From the Shadows",
+    0
+   ],
+   [
+    "Eye for Trouble",
+    0
+   ],
+   [
+    "Concussive Attack",
+    1
+   ],
+   [
+    "Distracted Target",
+    1
+   ],
+   [
+    "Killer Instinct",
+    1
+   ],
+   [
+    "Blinding Strike",
+    1
+   ],
+   [
+    "Dizzying Sweep",
+    1
+   ],
+   [
+    "Tenfold Attacks",
+    1
+   ],
+   [
+    "Deceptive Coin",
+    1
+   ],
+   [
+    "Careful Planning",
+    1
+   ],
+   [
+    "A Debt to Darkness",
+    2
+   ],
+   [
+    "Dissimulation",
+    2
+   ],
+   [
+    "Oath of the Brotherhood",
+    2
+   ],
+   [
+    "Perandus Heirloom",
+    2
+   ],
+   [
+    "Honed Blade",
+    2
+   ],
+   [
+    "Agile Succession",
+    2
+   ],
+   [
+    "Spectral Ward",
+    3
+   ],
+   [
+    "Subterfuge Mask",
+    3
+   ],
+   [
+    "Conservative Casting",
+    3
+   ],
+   [
+    "Siphon",
+    4
+   ],
+   [
+    "Mindful Awareness",
+    4
+   ]
+  ]
  }
 }
