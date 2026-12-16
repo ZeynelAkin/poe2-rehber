@@ -1,0 +1,350 @@
+350|Üzerindeki Gizem Akını etkisinde %# artış
+351|Üzerindeki Arkon güçlendirmelerinin etkisinde %# artış
+352|Tamamen Kırılmış Zırh etkisinde %# artış
+353|Yıldırma etkisinde %# artış
+354|Güçlendirilmiş Yeteneklerin uyguladığı Yıldırma etkisinde %# artış
+355|Küçük Pasif Yeteneklerin etkisinde %# artış
+356|Yakın zamanda Güç yükü tükettiysen maksimum Enerji Kalkanında %# artış
+357|Maksimum Rünik Korumada %# artış
+358|Mesafede İsabet Derecesi cezasında %# artış
+359|Telafi Etkilerinin hızında %# artış
+360|Savaş Naralarının saydığı toplam Güçte %# artış
+361|%# daha az Zırh ve Kaçınma Derecesi
+362|%# daha az Nitelik
+363|Kuşatılmışken %# daha az hasar alırsın
+364|Varlığında tek bir Nadir veya Eşsiz düşman varken %# daha az hasar alırsın
+365|%# daha az Elemental Hasar alırsın
+366|%# daha az Kaçınma Derecesi
+367|Engellenen vuruşlar için %# daha az Geri Savrulma mesafesi
+368|Uyguladığın Soğumanın Etki Gücü %# daha az
+369|Uyguladığın Şokun Etki Gücü %# daha az
+370|Hareket ederken Yetenek kullanmaktan gelen Hareket Hızı Cezası %# daha az
+371|%# daha az Zehir Süresi
+372|Canın Doluyken %# daha az Can sömürürsün
+373|Üzerindeki Arkon güçlendirmelerinin etkisi %# daha az
+374|Hiddetin etkileri %# daha az
+375|Oluşturduğun Zemin Yüzeylerinin Etki Alanı %# daha fazla
+376|Kuşanılmış Gövde Zırhından %# daha fazla Zırh
+377|%# daha fazla Tılsım Yükü kazanırsın
+378|Ağır Sersemletilmiş Düşmanlara karşı %# daha fazla Hasar
+379|Topuzlarla Ağır Sersemletilmiş Düşmanlara karşı %# daha fazla Hasar
+380|Kuşatılmışken %# daha fazla Hasar
+381|Varlığında tek bir Nadir veya Eşsiz düşman varken %# daha fazla Hasar
+382|Enerji Kalkanın yoksa Yeteneklerin Mana Bedeli %# daha fazla
+383|%# daha fazla Maksimum Can
+384|%# daha fazla Maksimum Yıldırım Hasarı
+385|Kritik Vuruşlarla %# daha fazla Sersemletme Birikimi
+386|Açık Zayıflığı olan düşmanlara karşı %# daha fazla hasar
+387|Öldürücü Darbede düşmanlardaki Kan Kaybının %#'i Can olarak sömürülür
+388|Alınan Soğuk Hasarın %#'i Ateş Hasarı olarak alınır
+389|Alınan Hasarın %#'i Can, Mana ve Enerji Kalkanı olarak telafi edilir
+390|Vuruş Hasarının %#'i senden önce hasar alabilen Yoldaşının Canından alınır
+391|Vuruş Hasarının %#'i senden önce en yakın Karaltının Canından alınır
+392|Vuruş Hasarının %#'i senden önce en yakın Toteminin Canından alınır
+393|Son # saniyede Mana Şişesi kullandıysan ¶ Hasarın %#'i Candan önce Manadan alınır
+394|Odaklanırken alınan Hasarın %#'i Can olarak telafi edilir
+395|Alınan Hasarın %#'i Enerji Kalkanını atlar
+396|Saptırılan vuruşlardan alınan Hasarın %#'i Can olarak telafi edilir
+397|Alınan Elemental Hasarın %#'i Can olarak telafi edilir
+398|Kaçınma Derecesinin %#'i Elemental Hasar azaltması da sağlar
+399|Can düşükken Can Şişesi Geri Kazanımının %#'i anında uygulanır
+400|Vuruşlardan gelen Can Kaybının %#'i önlenir, bunun yerine o kadar Can # saniye boyunca kaybedilir
+401|Şişelerden Can Geri Kazanımının %#'i Manaya da uygulanır
+402|Alınan Yıldırım Hasarının %#'i Ateş Hasarı olarak alınır
+403|Şişelerden Mana Geri Kazanımının %#'i Cana da uygulanır
+404|Önlenen Fiziksel Hasarın %#'i Can olarak telafi edilir
+405|Alınan Fiziksel Hasarın %#'i Can olarak telafi edilir
+406|Alınan Fiziksel Hasarın %#'i Kaos Hasarı olarak alınır
+407|Alınan Fiziksel Hasarın %#'i Soğuk Hasarı olarak alınır
+408|Alınan Fiziksel Hasarın %#'i Ateş Hasarı olarak alınır
+409|Alınan Fiziksel Hasarın %#'i Yıldırım Hasarı olarak alınır
+410|Son # saniyede Can Şişesi kullandıysan Yetenek Mana bedellerinin %#'i Can Bedeline dönüşür
+411|Büyü Hasarının %#'i Can olarak sömürülür
+412|Büyü Mana Bedelinin %#'i Can Bedeline dönüşür
+413|Diken Hasarının %#'i Can olarak sömürülür
+414|Zırhtan gelen Fiziksel Hasar Azaltman hesaplanırken ¶ mevcut Enerji Kalkanının %#'i Zırhına eklenir
+415|Kuşatılmışken İsabet Derecesinde %# azalma
+416|Hareket ederken İsabet Derecesinde %# azalma
+417|Alınan Zırh Kırmada %# azalma
+418|Üzerindeki Hasar Vermeyen Durum Etkilerinin Etkisinde %# azalma
+419|Yakın zamanda vurulmadıysan Kaçınma Derecesinde %# azalma
+420|Mana Şişelerinden kullanılan Şişe Yükünde %# azalma
+421|Bomba Hasarında %# azalma
+422|Bomba Patlama Süresinde %# azalma
+423|Son # saniyede Saplama çıkardığın her hedef için o hedefin Can Yenilenme Hızında %# azalma
+424|Üzerindeki Kanamanın Etki Gücünde %# azalma
+425|Üzerindeki Tutuşmanın Etki Gücünde %# azalma
+426|Hareket ederken Soğuk Yetenekleri kullanmaktan gelen Hareket Hızı Cezasında %# azalma
+427|Hareket ederken Ateş Yetenekleri kullanmaktan gelen Hareket Hızı Cezasında %# azalma
+428|Hareket ederken Yetenek kullanmaktan gelen Hareket Hızı Cezasında %# azalma
+429|Hazırdayken Hareket Hızı Cezasında %# azalma
+430|Varlık Etki Alanında %# azalma
+431|Büyü Yetenekleri için Atış Hızında %# azalma
+432|Minyon Yeteneklerinin Rezerve Verimliliğinde %# azalma
+433|Kum Diski Menzilinde %# azalma
+434|Yetenek Hızında %# azalma
+435|Üzerindeki Zayıflatmaların Yavaşlatma Gücünde %# azalma
+436|Büyü Alan Hasarında %# azalma
+437|Yeteneklerin Ruh Rezerve Verimliliğinde %# azalma
+438|Bozulmuş Kandan gelen ek Can Kaybında %# azalma
+439|Üzerindeki Durum Etkilerinin süresinde %# azalma
+440|Üzerindeki Şok etkisinde %# azalma
+441|Üzerindeki Solma etkisinde %# azalma
+442|Mesafede İsabet Derecesi cezasında %# azalma
+443|%# daha az maksimum can
+444|%# daha az maksimum mana
+445|%# daha fazla hareketsizlik birikimi
+446|+# Tılsım Yuvası
+447|+# Yüzük Yuvası
+448|Son # saniyede Görkem gerektiren bir Yetenek kullandıysan maksimum Hiddete +#
+449|Kuklacı maksimum yük sayısına +#
+450|Kuşatılmışken Kaçış Yuvarlanması mesafesine +# metre
+451|Son sekiz saniyede Atış Saldırısıyla vurduysan Yakın Dövüş Menziline +# metre
+452|Hançerlerle Yakın Dövüş Menziline +# metre
+453|Tek Elli Silahlarla Yakın Dövüş Menziline +# metre
+454|Kılıçlarla Yakın Dövüş Menziline +# metre
+455|Çift Elli Silahlarla Yakın Dövüş Menziline +# metre
+456|Her Çeviklik için Durum Etkisi Eşiğine +#
+457|Alınmış her Bağlı Önemli Pasif Yetenek için Zırha +#
+458|Kuşanılmış Botlardaki her # Eşya Enerji Kalkanı için Zırha +#
+459|Balista Totem Limitine +#
+460|Gömülü Bıçak Limitine +#
+461|Kuşanılmış Eldivenlerdeki her # Eşya Zırhı için Kaçınma Derecesine +#
+462|Kuşanılmış Miğferdeki her # Eşya Enerji Kalkanı için Kaçınma Derecesine +#
+463|Maksimum Karanlığa +#
+464|Kuşanılmış Miğferdeki her # Eşya Zırhı için Maksimum Enerji Kalkanına +#
+465|Kuşanılmış Gövde Zırhındaki her # Eşya Kaçınması için Maksimum Enerji Kalkanına +#
+466|Her # Maksimum Can için Maksimum Enerji Kalkanına +#
+467|Her # Maksimum Can için Maksimum Manaya +#
+468|Maksimum Hiddete +#
+469|Balta kuşanırken Maksimum Hiddete +#
+470|Her # Maksimum Can için Maksimum Ruha +#
+471|Karaltı Limitine +#
+472|Her boş Tılsım yuvan için Ruha +#
+473|Kuşanılmış Gövde Zırhındaki her # Kaçınma Derecesi için Ruha +#
+474|Kuşanılmış Gövde Zırhındaki her # Eşya Enerji Kalkanı için Ruha +#
+475|Her Çeviklik için Sersemletme Eşiğine +#
+476|Her Kuvvet için Sersemletme Eşiğine +#
+477|Herhangi bir Niteliğe +#
+478|Şekil Değiştirmişken maksimum Hiddete +#
+479|Maksimum Elemental Aşılama sayısına +#
+480|Bir hedefi delip geçmek için +%# aşan şans
+481|Ek bir Atış ateşlemek için +%# aşan şans
+482|Zırhın +%#'i Kaos Hasarına karşı da geçerlidir
+483|Zırhın +%#'i Soğuk Hasarına karşı da geçerlidir
+484|Zırhın +%#'i Elemental Hasara karşı da geçerlidir
+485|Şekil Değiştirmişken Zırhın +%#'i Elemental Hasara karşı da geçerlidir
+486|Zırhın +%#'i Ateş Hasarına karşı da geçerlidir
+487|Zırhın +%#'i Yıldırım Hasarına karşı da geçerlidir
+488|Elçi Yeteneklerinin Kritik Vuruş Şansına +%#
+489|En az # Mavi Destek Taşı yuvadaysa Maksimum Soğuk Direncine +%#
+490|Yuvadaki her # Mavi Destek Taşı için Maksimum Soğuk Direncine +%#
+491|Şekil Değiştirmişken Maksimum Soğuk Direncine +%#
+492|En az # Kırmızı Destek Taşı yuvadaysa Maksimum Ateş Direncine +%#
+493|Yuvadaki her # Kırmızı Destek Taşı için Maksimum Ateş Direncine +%#
+494|Tutuşmuşken Maksimum Ateş Direncine +%#
+495|Şekil Değiştirmişken Maksimum Ateş Direncine +%#
+496|En az # Yeşil Destek Taşı yuvadaysa Maksimum Yıldırım Direncine +%#
+497|Yuvadaki her # Yeşil Destek Taşı için Maksimum Yıldırım Direncine +%#
+498|Şekil Değiştirmişken Maksimum Yıldırım Direncine +%#
+499|Yakın zamanda vurulduğun her Elemental Hasar Türünün Maksimum Direncine +%#
+500|Tüm Yeteneklerin Kalitesine +%#
+501|Diken Kritik Vuruş Şansına +%#
+502|En az # Kırmızı, Yeşil ve Mavi Destek Taşı yuvadaysa ¶ tüm Maksimum Elemental Dirençlere +%#
+503|Gizliliğe girdiğinde Enerji Kalkanı Dolum Gecikmesine -# saniye
+504|Yetenek kullanırken harcanan her Kombo için mevcut Enerji Kalkanı Dolum gecikmesine -# saniye
+505|Ekipmanındaki Put olmayan her Takviye için tüm Elemental Dirençlere -%#
+506|Maksimum Enerji Kalkanının %#'ini Donma Eşiğine ekler
+507|Saldırılara # - # Yıldırım hasarı ekler
+508|Yakın zamanda Hiddet kazandıysan Varlığındaki Müttefikler saniyede # Hiddet yeniler
+509|Varlığındaki Müttefikler saniyede Maksimum Canının %#'ini yeniler
+510|Varlığındaki Müttefikler %# artırılmış hasar verir
+511|Varlığındaki Müttefikler, ana el Silahının hasarının ¶ %#'i kadar ek Saldırı Hasarı kazanır
+512|Varlığındaki Müttefikler %# artırılmış Saldırı Hızına sahiptir
+513|Varlığındaki Müttefikler %# artırılmış Büyü kullanma hızına sahiptir
+514|Varlığındaki Müttefikler %# artırılmış Görkem üretimine sahiptir
+515|Varlığındaki Müttefikler İsabet Derecesine +# kazanır
+516|Pusu vuruşları Hasarın %#'i kadar Bozulmuş Kan uygular
+517|Atasal Güçlendirilmiş Saldırılar %# artırılmış Hasar verir
+518|Bir İşareti düşman üzerinde tükettiğinde Düşmanlara # Kritik Zayıflık uygula
+519|Gizem Akını Mana Yenilenme Hızı yerine daha fazla Can Yenilenme Hızı verir
+520|Arkon güçlendirmeleri ayrıca Kritik Hasar Bonusunda %# artış sağlar
+521|Arkon güçlendirmeleri ayrıca Hareket Hızında %# artış sağlar
+522|Arkon güçlendirmeleri ayrıca tüm Elemental Dirençlere +%# sağlar
+523|Arkon güçlendirmelerinden birini kaybettikten sonra toparlanma süresi yoktur
+524|Alan Yeteneklerinin vuruşta Düşmanları Geri Savurma şansı %#
+525|Oklar uzağa gittikçe Kritik Hasar Bonusu kazanır, # metreden sonra ¶ en fazla %# artırılmış Kritik Hasar Bonusu
+526|Saldırı Hasarı Düşman Elemental Dirençlerinin %#'ini deler
+527|Saldırı vuruşları hedeflerdeki # saniyeden eski Kanamaları Şiddetlendirir
+528|Kalkan tutarken Saldırı Yetenekleri %# artırılmış Hasar verir
+529|Saldırılar Hasarın %#'i kadar ek Kaos Hasarı kazanır
+530|Saldırılar Can Bedellerinin %#'i kadar ek Fiziksel hasar kazanır
+531|Balistaların kullandığı Saldırılar %# artırılmış Saldırı Hızına sahiptir
+532|Totemlerin kullandığı Saldırılar %# artırılmış Saldırı Hızına sahiptir
+533|Silahlarınla yapılan Saldırılar, Silahtaki İsabet Derecesinin ¶ %#'i kadar Ek Fiziksel Hasar kazanır
+534|Tek Elli Silahlarla Saldırıların Durum Etkisi uygulama şansında %# artış
+535|Taşların Nitelik Gereksinimleri en yüksek Niteliğinle karşılanabilir
+536|Sancak güçlendirmeleri alandan çıktıktan sonra # saniye üzerinde kalır
+537|Sancak Yeteneklerinin Aura Etki Gücünde %# artış
+538|Sancaklar etkilenen hedeflere ayrıca tüm Elemental Dirençlere +%# verir
+539|Sancaklar saniyede # Görkem kazanır
+540|Büyüler için Temel Kritik Vuruş Şansı %#'dir
+541|Ayı Ruhu Vahşinin Kucaklaması'nı kazanır
+542|Yeteneklerinde Coşku yükü tüketmenin faydalarının iki katına çıkma şansı %#
+543|Uyguladığın Kanama hasarını %# daha hızlı verir
+544|Engellerken her # saniyede bir önündeki # metredeki düşmanları Kör eder
+545|Düşmanlara vuruşla uyguladığın Körlük sana da uygulanır
+546|Gövde Zırhı Görkem üretiminde %# artış verir
+547|Gövde Zırhı Ruhta %# artış verir
+548|Gövde Zırhı Kuvvette %# artış verir
+549|Gövde Zırhı Diken hasarında %# artış verir
+550|Gövde Zırhı maksimum Canda %# artış verir
+551|Gövde Zırhı: Vuruşlardan alınan Fiziksel Hasarın %#'i Ateş Hasarı olarak alınır
+552|Gövde Zırhı: Zırhın +%#'i Kaos Hasarına karşı da geçerlidir
+553|Gövde Zırhı: Zırhın +%#'i Elemental Hasara karşı da geçerlidir
+554|Gövde Zırhı Ateş Direncine +%# verir
+555|Gövde Zırhı: Sana karşı vuruşların Kritik Hasar Bonusu %# azalır
+556|Gövde Zırhı: Hasar Veren Durum Etkilerinden etkilenmezsin
+557|Gövde Zırhı: saniyede maksimum Canın %#'ini yenilersin
+558|Yakın zamanda Yeniden Doldurduysan Arbalet Saldırılarıyla ateşlenen cıvataların ¶ Mühimmat harcamama şansı %#
+559|Kemik Büyüleri, Kritik Vuruş Şansında %# artış kazanabiliyorsa # Kirletici kaldırır
+560|Güçlendirilmiş Yetenekler %# artırılmış Hasar verir
+561|Güçlendirilmiş Yeteneklerin Etki Alanında %# artış
+562|Güçlendirilmiş Yeteneklerin vuruşta Yıldırma şansı %#
+563|Yay Saldırıları İnfaz Darbesine sahiptir
+564|Verilen Vuruş Hasarının %#'i kadar Zırh Kırar
+565|Vuruşta verilen Hasarın %#'i kadar düşman Konsantrasyonunu kırar
+566|Üzerindeki Güçlendirmeler %# daha yavaş sona erer
+567|Öldürdüğün Yanan Düşmanların %# şansla patlayıp ¶ maksimum Canlarının onda biri kadar Ateş Hasarı vermesi
+568|Filakteriye Eşsiz olmayan bir Temel Mücevher yerleştirilebilir
+569|Yetersiz yükü olan Tılsımları tetiklemek için maksimum Mananın %#'ini tüketebilirsin
+570|Yalnızca Normal Gövde Zırhı kullanabilirsin
+571|Vücuduna Rün dövmesi yaptırabilir, ¶ ek yalnızca-Rün yuvaları kazanırsın: ¶ • # Miğfer yuvası ¶ • # Gövde Zırhı yuvası ¶ • # Eldiven yuvası ¶ • # Bot yuvası
+572|Canın Doluyken Kör edilemezsin
+573|Savuştururken Kritik Vuruş alamazsın
+574|Koşarken Ağır Sersemletilemezsin
+575|Yakın zamanda vurulmadıysan Hafif Sersemletilemezsin
+576|Ekipmandan Ruh kazanamazsın
+577|# Envanter Yuvası ekleyen bir Sandık taşırsın
+578|Baykuş Tüyü ile Kuvvetlendirilmiş Yeteneklerin merkez Atışı Süzülen Zemin izi bırakır
+579|Saldırılarla İsabet şansı %#'i aşabilir ¶ Saldırı İsabet şansı fazlasının %#'i kadar ek Kritik Vuruş Şansı kazanırsın
+580|Vuruşlardan gelen Kaos Hasarı Yanıcılık ve Tutuşma Etki Güçlerine de katkı sağlar
+581|Vuruşlardan gelen Kaos Hasarı Donma Birikimine de katkı sağlar
+582|Sana uygulanan Tılsımların Etkisinde her boş Tılsım yuvası için %# artış
+583|Tılsımlar saniyede # yük kazanır
+584|Öğrenip pasif faydalarının kilidini açacağın bir kültür seç
+585|Gizliliğin bozulduğunda Varlığındaki tüm Kalıntıları toplarsın
+586|Yoldaşlar Hareketsiz bırakılmış düşmanlara %# artırılmış hasar verir
+587|Yoldaşlar Ekipmanındaki her Put için %# artırılmış hasar verir
+588|Yoldaşlar Hasarın %#'i kadar Ek Kaos Hasarı kazanır
+589|Yoldaşlar Hasarın %#'i kadar Ek Soğuk Hasarı kazanır
+590|Yoldaşlar senin Kuvvetini kazanır
+591|Yoldaşların Öldürmede Amansız Hücum kazanma şansı %#
+592|Yoldaşların Etki Alanında %# artış
+593|Yoldaşların Hareket Hızında %# artış
+594|Yoldaşlar Kaos Direncine +%# kazanır
+595|Yoldaşlar tüm Elemental Dirençlere +%# kazanır
+596|Yoldaşların vuruşta Zehirleme şansı %#
+597|Şekil Değiştirmişken Varlığındaki Yoldaşlar Amansız Hücuma sahiptir
+598|İnsan formuna dönerken tüm Hiddeti tüketir, tüketilen her Hiddet için maksimum canın %#'ini geri kazanırsın
+599|Görkem tüketmek, tüketilen her Görkem için # saniye boyunca Saldırı hasarında %# artış verir, en fazla %#
+600|Kritik Vuruşlar %# artırılmış Zırh Kırar
+601|Kritik Vuruşlar Düşman Canavarların negatif olmayan Elemental Dirençlerini yok sayar
+602|Yoldaşın Varlığındayken Canavarlara (Beast) karşı İnfaz Darbesi
+603|İşaretlediğin Düşmanlara karşı İnfaz Darbesi
+604|Senin ya da Varlığındaki Müttefiklerin öldürdüğü Lanetli Düşmanların %# şansla patlayıp maksimum Canlarının dörtte biri kadar Fiziksel Hasar vermesi
+605|Senin ya da Varlığındaki Müttefiklerin öldürdüğü Lanetli Düşmanların %# şansla patlayıp maksimum Canlarının dörtte biri kadar Kaos hasarı vermesi
+606|Sabitlediğin Düşmanlardaki Lanetler sona ermez
+607|Hançer Yeteneklerinin ateşlenen Atış sayısını ikiye katlama şansı %#
+608|Son # saniyede Görkem gerektiren bir Yetenek her kullanışın için Hasar Elemental Dirençlerin %#'ini deler
+609|Mana düşükken Hasar Yıldırım Direncinin %#'ini deler
+610|Şekil Değiştirmişken Hasar Düşman Elemental Dirençlerinin %#'ini deler
+611|Ağır Sersemletilmiş Düşmanlara karşı vuruş Hasarı Şanslıdır
+612|Üzerinde zaten bir tane varken sana Hasar Veren Durum Etkisi uygulanamaz
+613|Oluşturduğun Karanlık Kalıntıları ayrıca # Gölge Pelerini verir
+614|Eksik Konsantrasyonlarına göre Düşmanlara %# daha fazla Hasar verirsin
+615|Tehlikelerin uyguladığı Zayıflatmaların Yavaşlatma Etki Gücünde %# artış
+616|Zırhının %#'i ile savunursun
+617|Kritik Vuruşlara karşı Zırhının %#'i ile savunursun
+618|#m'den uzaktaki Düşmanların vuruşlarına karşı Zırhının %#'i ile savunursun
+619|Atış Saldırılarına karşı Zırhının %#'i ile savunursun
+620|Enerji Kalkanın düşük değilken Zırhının %#'i ile savunursun
+621|Yakın zamanda Saptırmadıysan aldığın vuruşları Saptırırsın
+622|Gizlilikteyken tüm vuruşları Saptırırsın
+623|Saptırılan vuruşlar sana Kanama uygulayamaz
+624|Saptırılan vuruşlar seni Sakatlayamaz
+625|Saptırılan vuruşlar Gizliliği bozmaz
+626|Yakın zamanda Saptırmadıysan Saptırmak Coşku yükü verir
+627|İblis Alevinin üst sınırı yoktur
+628|Patlatıcı yeteneklerin Etki Alanında %# artış
+629|Patlatıcı yeteneklerin hasarında %# azalma
+630|Kaçış en fazla # Baykuş Tüyü harcayabilir, harcanan her ek Tüy için ¶ İlkel Ganimet %# daha fazla Kuvvetlendirme etkisi verir
+631|Hedeflerin aynı anda etkilenebileceği Zehir sayın iki katına çıkar
+632|Yankılanan Büyülerin Etki Alanında %# artış
+633|Tehlikelerle uyguladığın Elektrik Çarpması bir kez daha Tüketilebilir
+634|Elemental yetenek limitine +#
+635|Kuvvetlendirilmiş Saldırılar Hasarın %#'i kadar Ek Soğuk Hasarı kazanır
+636|Kuvvetlendirilmiş Saldırılar Fiziksel Hasarın %#'i kadar Ek Ateş hasarı kazanır
+637|Kuvvetlendirilmiş Saldırılar %# artırılmış Hasar verir
+638|Kuvvetlendirilmiş Saldırıların Sersemletme Birikiminde %# artış
+639|Kör ettiğin Düşmanların Kritik Vuruş Şansında %# azalma
+640|Dondurduğun Düşmanlar Soğuk Direncine -%# alır
+641|Dondurduğun Düşmanlar %# artırılmış Soğuk Hasarı alır
+642|Tutuşturduğun Düşmanlar Ateş Direncine -%# alır
+643|Tutuşturduğun Düşmanlar, senin tarafından tutuşturuldukları her saniye için kalıcı olarak %# artırılmış Ateş Hasarı alır, en fazla %#
+644|Sabitlediğin Düşmanlar Kritik Vuruş yapamaz
+645|Sabitlediğin Düşmanların Hasarında %# azalma
+646|Hareketsiz bıraktığın Düşmanlar # saniye Yıldırılır
+647|Sabitlenmeleri kalktıktan sonra Düşmanlar # saniye Sakatlanır
+648|Düşmanların Maksimum Konsantrasyonu Maksimum Canlarının %#'ine eşittir
+649|Düşmanlar sana karşı Mesafeye bağlı İsabet Cezası alır
+650|Oluşturduğun Kırılmış Zemindeki Düşmanlar %# artırılmış Hasar alır
+651|Varlığındaki Düşmanların Can Yenilenme hızında %# azalma
+652|Varlığındaki Düşmanlar Maruziyete sahiptir
+653|İşaretlediğin Düşmanların yakınındaki Düşmanlar Kör edilir
+654|Son # saniyede Konsantrasyon kaybetmediyse Düşmanlar her saniye Konsantrasyonlarının %#'ini geri kazanır
+655|Soğumuş Zeminde duran Düşmanlar %# artırılmış Ateş Hasarı alır
+656|Tutuşmuş Zeminde duran Düşmanlar %# artırılmış Soğuk Hasarı alır
+657|# metre içindeki Düşmanların Gizlilik algılama menzilinde %# azalma
+658|Karaltılarının # metre yakınındaki Düşmanlar Musallat olunmuş olur
+659|Lanetlediğin Düşmanlar Aksatılır, Hareket Hızlarında %# azalma
+660|Lanetlediğin Düşmanlar Enerji Kalkanı dolduramaz
+661|Lanetlediğin Düşmanlar Kaos Direncine -%# alır
+662|Elektrik Çarptırdığın Düşmanların aldığı Hasarda %# artış
+663|Zırhını Tamamen Kırdığın Düşmanlar Sakatlanır
+664|Zırhını Tamamen Kırdığın Düşmanlar Can Yenileyemez
+665|Şekil Değiştirmişken Ağır Sersemlettiğin Düşmanlar # saniye Yıldırılır
+666|İşaretlediğin Düşmanlar Kritik Vuruş yapamaz
+667|İşaretlediğin Düşmanların İsabet Derecesinde %# azalma
+668|Kan Zemininde öldürdüğün düşmanların %# şansla patlayıp maksimum Canlarının onda biri kadar Fiziksel Hasar vermesi
+669|Kuvvetlendirilmiş Saldırılarla öldürdüğün düşmanların %# şansla patlayıp maksimum Canlarının onda biri kadar Ateş Hasarı vermesi
+670|Ölümsüz Minyonlarının Kritik Vuruş yaptığı Düşmanların Can Yenilenme Hızında # saniye boyunca %# azalma
+671|Kuşanılmış Gövde Zırhından gelen Kaçınma Derecesi yarıya iner
+672|Kuşanılmış Miğfer, Eldiven ve Botlardan gelen Kaçınma Derecesi iki katına çıkar
+673|Her # Hiddet ayrıca Fiziksel Hasarda %# artış verir
+674|Her # saniyede bir Varlığındaki bir Cesedi Tüketerek # Kirletici kazanırsın
+675|Her Hiddet ayrıca Zırhta %# artış verir
+676|Her Hiddet ayrıca Kaçınma Derecesinde %# artış verir
+677|Her Hiddet ayrıca Ateş Hasarında %# artış verir
+678|Her Hiddet ayrıca Büyü Hasarında %# artış verir
+679|Her Hiddet ayrıca Sersemletme Eşiğinde %# artış verir
+680|Her Hiddet ayrıca sana Minyon Hasarında %# artış verir
+681|Kendin kullandığın, Çatlak oluşturmayan her Üçüncü Çarpma yeteneği ilk alanın önünde ve her iki yanında # ek artçı şok yaratır
+682|Her beş Hiddet ayrıca sana Minyon Saldırı Hızında %# artış verir
+683|Kendin kullandığın her ikinci Çarpma Yeteneği Atasal Güçlendirilir
+684|Uyguladığın Maruziyet Dirençleri ek %# düşürür
+685|Yankılanabilir Büyülerin son Yankısı hedef Alanın iki yanına rastgele bir eksende de Yankılanır
+686|Son Darbeler art arda iki kez yapılabilir
+687|Çatlak Yeteneklerinin Limitine +#
+688|Çatlaklar bir kez daha dallanır
+689|Parça Yetenekleri %# artırılmış Hasar verir
+690|Parça Yetenekleri # ek Atış ateşler
+691|Yakın zamanda Parça tetiklenmediyse Parça Yetenekleri # ek Atış ateşler
+692|Parça Yeteneklerinin Etki Alanında %# artış
+693|Parça Yeteneklerinin Etki Alanında Patlama Süresinin her saniyesi için %# artış
+694|Parça Yeteneklerinin Patlama Süresinde %# artış
+695|Parça Yeteneklerinin Donma Birikiminde %# artış
+696|Parça Yeteneklerinin Patlama Süresinde %# azalma
+697|Parçaların ikinci kez Patlama şansı %#
+698|Uyguladığın Donma kaldırılmadan önce +# kez daha Tüketilebilir
+699|Tehlikelerle uyguladığın Donma bir kez daha Tüketilebilir

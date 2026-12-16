@@ -1,0 +1,341 @@
+700|Uyguladığın Tamamen Kırılmış Zırh, vuruşlardan alınan Soğuk ve Yıldırım Hasarını da artırır
+701|Uyguladığın Tamamen Kırılmış Zırh, vuruşlardan alınan Ateş Hasarını da artırır
+702|Uyguladığın Tamamen Kırılmış Zırh bunun yerine vuruşlardan alınan tüm Hasarı artırır
+703|Öldürülen düşmanların her Gücü için # Öldürme Serisi kazanırsın
+704|Açılış Darbesi vurduğunda # Can kazanırsın
+705|Yakın Dövüş Balta vuruşunda # Hiddet kazanırsın
+706|Yakın Dövüş vuruşunda # Hiddet kazanırsın
+707|Varlığında Gömülü Bıçak varken Yakın Dövüş vuruşunda # Hiddet kazanırsın
+708|Bir Düşman sana vurduğunda # Hiddet kazanırsın
+709|Vuruşun bir hedefi Tutuşturduğunda # Hiddet kazanırsın
+710|Öldürülen Nadir veya Eşsiz Düşmanların her Gücü için # Biçicinin Dokunuşu kazanırsın
+711|Varlığında Nadir veya Eşsiz bir canavar varken her # saniyede # Yiğitlik kazanırsın
+712|Tüketilen her # Görkem için # Yiğitlik kazanırsın
+713|Kalkanın değeri yerine Kuşanılmış Kalkandan %# Temel Engelleme Şansı kazanırsın
+714|Donmuş hedeflere karşı Soğuk Hasarın %#'i kadar Ek Ateş Hasarı kazanırsın
+715|Soğuk hasarın %#'i kadar Ek Yıldırım hasarı kazanırsın
+716|Hasarın %#'i kadar Ek Kaos Hasarı kazanırsın
+717|Hasarın %#'i kadar Ek Soğuk Hasarı kazanırsın
+718|Şekil Değiştirmişken Hasarın %#'i kadar Ek Soğuk Hasarı kazanırsın
+719|Soğumuş Zemindeyken Hasarın %#'i kadar Ek Soğuk Hasarı kazanırsın
+720|Hasarın %#'i kadar rastgele bir Elementten Ek Hasar kazanırsın
+721|Şekil Değiştirmişken Hasarın %#'i kadar rastgele bir Elementten Ek Hasar kazanırsın
+722|Hasarın %#'i kadar Ek Ateş Hasarı kazanırsın
+723|Son # saniyede ateşlenen her farklı Bomba için ¶ Hasarın %#'i kadar Ek Ateş Hasarı kazanırsın
+724|Son # saniyede Dayanıklılık yükü tükettiysen Hasarın %#'i kadar Ek Ateş Hasarı kazanırsın
+725|Şekil Değiştirmişken Hasarın %#'i kadar Ek Ateş Hasarı kazanırsın
+726|Tutuşmuş Zemindeyken Hasarın %#'i kadar Ek Ateş Hasarı kazanırsın
+727|Hasarın %#'i kadar Ek Yıldırım Hasarı kazanırsın
+728|Şekil Değiştirmişken Hasarın %#'i kadar Ek Yıldırım Hasarı kazanırsın
+729|Şoklu Zemindeyken Hasarın %#'i kadar Ek Yıldırım Hasarı kazanırsın
+730|Hasarın %#'i kadar Ek Fiziksel Hasar kazanırsın
+731|Sabitlenmiş Düşmanlara karşı Hasarın %#'i kadar Ek Fiziksel Hasar kazanırsın
+732|Elemental Hasarın %#'i kadar Ek Soğuk Hasarı kazanırsın
+733|Elemental Hasarın %#'i kadar Ek Ateş Hasarı kazanırsın
+734|Elemental Hasarın %#'i kadar Ek Yıldırım Hasarı kazanırsın
+735|Kaçınma Derecesinin %#'i kadar ek Durum Etkisi Eşiği kazanırsın
+736|Yıldırım hasarının %#'i kadar Ek Soğuk hasarı kazanırsın
+737|Sersemlemiş (Daze) Düşmanlara karşı Fiziksel Hasarın %#'i kadar Ek Soğuk Hasarı kazanırsın
+738|Şoklanmış Düşmanlara karşı Fiziksel Hasarın %#'i kadar Ek Soğuk Hasarı kazanırsın
+739|Ağır Sersemletilmiş Düşmanlara karşı Fiziksel Hasarın %#'i kadar Ek Ateş Hasarı kazanırsın
+740|Soğumuş Düşmanlara karşı Fiziksel Hasarın %#'i kadar Ek Yıldırım Hasarı kazanırsın
+741|Sersemlemiş (Daze) Düşmanlara karşı Fiziksel Hasarın %#'i kadar Ek Yıldırım Hasarı kazanırsın
+742|Elektrik Çarpmış Düşmanlara karşı Fiziksel Hasarın %#'i kadar Ek Yıldırım Hasarı kazanırsın
+743|Zekân kadar İsabet Derecesi kazanırsın
+744|Botlarındaki Kaçınma ve Zırhtan düşük olanı kadar Durum Etkisi Eşiği kazanırsın
+745|En az # saniye Şekil Değiştirmiş kaldıktan sonra ¶ İnsan formuna döndüğünde Gizem Akını kazanırsın
+746|Kuşanılmış Bot, Eldiven ve Miğferin toplam Kuvvet Gereksiniminin %#'i kadar Zırh kazanırsın
+747|Kum Duruşuna girdiğinde # saniye Sarn Şampiyonu olursun
+748|Kan Duruşuna girdiğinde # saniye Theopolis Şampiyonu olursun
+749|Zırhının %#'i kadar Saptırma Derecesi kazanırsın
+750|Kaçınma Derecenin %#'i kadar Saptırma Derecesi kazanırsın
+751|Maksimum Mananın %#'ini harcadıktan sonra Elemental Arkon kazanırsın
+752|Enerji Kalkanı Dolumun başladığında Elemental Arkon kazanırsın
+753|Engellenen Hasarın %#'i kadar # saniye Koruma kazanırsın
+754|Güçlendirilmiş Yeteneklerle Öldürücü Darbede # saniye Amansız Hücum kazanırsın
+755|Şişe kullandığında Amansız Hücum kazanırsın
+756|Baykuş Tüylerini %# daha hızlı kazanırsın
+757|Şekil Değiştirmişken maksimum Canının %#'i kadar Fiziksel Diken hasarı kazanırsın
+758|Miğferindeki Kaçınma ve Zırhtan düşük olanı kadar Sersemletme Eşiği kazanırsın
+759|Yetenek kullanımında Arka Rüzgar kazanırsın
+760|Bir Elemental Aşılama tükettiğinde Güç yükü kazanırsın
+761|Her # saniyede bir İlkel Baykuş Tüyü kazanırsın, en fazla # ¶ Kaçış yaptığında bir Baykuş Tüyü harcayarak İlkel Ganimeti tetiklersin
+762|Hareket ettiğin her # metre için bir Canlı Işık kazanırsın, en fazla # ¶ Saldırdığında tüm Canlı Işıkları harcayarak Canlı İzdihamı tetiklersin
+763|Canlı İzdiham bittiğinde bir Canlı Işık kazanırsın
+764|Her saniye bir Yeşim yükü kazanırsın
+765|Kuşanılmış Zırh Eşyalarındaki Eşya Zırhının %#'i kadar ek Sersemletme Eşiği kazanırsın
+766|Kuşanılmış Gövde Zırhındaki Eşya Enerji Kalkanının %#'i kadar ek maksimum Can kazanırsın
+767|Nadir veya Eşsiz bir Düşmanı Ağır Sersemlettiğinde Dayanıklılık yükü kazanırsın
+768|Ek bir Silah Seti kazanırsın ¶ Her Silah Seti için # ücretsiz Silah Ustalığı seç
+769|Bir renkten diğerlerinden daha fazla Destek Taşın yuvadaysa bir Elemental Durum Etkisine bağışıklık kazanırsın: ¶ • Kırmızı: Tutuşma ¶ • Yeşil: Şok ¶ • Mavi: Soğuma
+770|Rün ve Putlardaki Bağlı değiştiricilerin faydalarını kazanırsın
+771|Kuşandığın Eldivenlerin Temel Türü Taş Yumruklara dönüşür ve ¶ Açık Değiştiricileri daha güçlü ilgili Değiştiricilere dönüşür
+772|Minyonların Dirildiğinde onlara # saniye Elemental Arkon verirsin
+773|# ek Yetenek Yuvası verir
+774|Bomba Yetenekleri ek bir Atış ateşler
+775|Bomba Yetenekleri +# Bekleme Kullanımına sahiptir
+776|Bombaların ikinci kez etkinleşme şansı %#
+777|Tehlikeler kuruluyken saniyede %# Kritik Hasar Bonusu kazanır, en fazla %#
+778|Tehlikelerin Yeniden Kurulmak için %# aşan şansı vardır
+779|Elçi Yeteneklerinin Etki Alanında %# artış
+780|Vuruşlar Durum Etkisi altındaki hedeflerde %# artırılmış Zırh Kırar
+781|Kum Disklerinin vuruşları # Rüzgar Bıçağı uygular
+782|Vuruşların Düşman Canavar Elemental Direnç değerlerini tersine çevrilmiş sayma şansı %#
+783|Vuruşlar Sabitlenmiş Düşman Canavarların Fiziksel Hasar Azaltmasını yok sayar
+784|Vuruşlar Donmuş Düşmanların negatif olmayan Elemental Dirençlerini yok sayar
+785|Düşmanları Ağır Sersemleten vuruşlar İnfaz Darbesine sahiptir
+786|Kuvvetlendirilmiş Saldırılarla vuruşlar Saplar
+787|Uyguladığın Tutuşmalar # metre içinde ¶ # saniye kalan diğer Düşmanlara yayılır
+788|Eldiven kuşanmak için Nitelik Gereksinimlerini yok sayarsın
+789|Kuşanılmış Miğferin Zırhı Kaçınma Derecesinden yüksekse Kanamaya bağışıksın
+790|Şekil Değiştirmişken Kanamaya bağışıksın
+791|Bir Arkon güçlendirmesinin etkisindeyken Kanamaya bağışıksın
+792|Bozulmuş Kana bağışıksın
+793|Maruziyete bağışıksın
+794|Bir Arkon güçlendirmesinin etkisindeyken Donma ve Soğumaya bağışıksın
+795|Aksatmaya bağışıksın
+796|Sakatlanmaya bağışıksın
+797|Şekil Değiştirmişken Sakatlanmaya bağışıksın
+798|Zehre bağışıksın
+799|Kuşanılmış Miğferin Kaçınma Derecesi Zırhından yüksekse Zehre bağışıksın
+800|Bir Arkon güçlendirmesinin etkisindeyken Şoka bağışıksın
+801|Sabitlediğin hedeflere uygulanan Saplamaların Etki Gücünde %# artış
+802|Yoldaş Hasarına yapılan artış ve azalmalar sana da uygulanır
+803|Mana Yenilenme Hızına yapılan artış ve azalmalar ¶ Şişelerle Geri Kazanılan Mana miktarına da uygulanır
+804|Kanama Etki Gücüne yapılan artış ve azalmalar Kan Zemininin zamanla hasarına da uygulanır
+805|Doğal Hiddet kaybı # saniye daha geç başlar
+806|Niteliklerden kazanılan doğal bonuslar iki katına çıkar
+807|Doğal Hiddet kaybı %# daha yavaştır
+808|Öldürdüğünde Varlığındaki düşmanları Yıldırırsın
+809|Çağrılmış Büyüler %# artırılmış Hasar verir
+810|Çağrılmış Büyülerin yarı kadar Enerji tüketme şansı %#
+811|Çağrılmış yeteneklerin Maksimum Enerjisinde %# artış
+812|Çağırma Büyülerinin Kritik Hasar Bonusunda %# artış
+813|Kanamadan etkilenmezsin
+814|Kaos Direncine %+#
+815|Kaos Direncine %-#
+816|Dövüş Sopasıyla Kritik Vuruş yaparsan Düşmanları Geri Savurur
+817|Kuvvet ve zekâya +#
+818|Kuvvete +#
+819|Vuruşlarından Can sömürmen Yoldaşının da aynı miktarda Can sömürmesini sağlar
+820|Rezerve edilmemiş Can dolduğunda Can Şişesi Etkileri kaldırılmaz ¶ Can Şişesi Etkileri sıraya girmez
+821|Can Şişeleri Mana da geri kazandırır ¶ Mana Şişeleri Can da geri kazandırır
+822|Sana uygulanan Can Şişeleri, uyguladıkları Can Geri Kazanımının %#'i kadar # saniye Koruma verir
+823|Can Şişeleri saniyede # yük kazanır
+824|Can Sömürüsü maksimum Canı aşabilir
+825|Can Sömürüsü Fiziksel hasarın yanı sıra Elemental hasarına göre de geri kazandırır
+826|Can Sömürüsü Fiziksel hasarın yanı sıra Ateş hasarına göre de geri kazandırır
+827|Şişelerinden gelen Can Geri Kazanımı Yoldaşlarına da uygulanır
+828|Şoklu Zemindeki düşmanlara vuruşlardan gelen Yıldırım Hasarı Elektrik Çarpması Birikimine katkı sağlar
+829|Vuruşlardan gelen Yıldırım hasarı Elektrik Çarpması Birikimine katkı sağlar
+830|Vuruşlardan gelen Yıldırım hasarı Şok Şansına katkı sağlamaz
+831|Bir vuruştan Fiziksel Hasar aldığında # Kirletici kaybedersin
+832|Bir Kaos Yeteneği kullandığında maksimum Can ve Enerji Kalkanının %#'ini kaybedersin
+833|Maksimum Kaos Direncine %+#
+834|Maksimum cana +#
+835|Maksimum hiddete +#
+836|Maksimum manaya +#
+837|Mana düşükken kullanılırsa, Rezerve edilmemiş Mana dolduğunda Mana Şişesi Etkileri kaldırılmaz
+838|Mana Şişeleri saniyede # yük kazanır
+839|Mana Şişeleri # yükten azken saniyede # yük kazanır
+840|İşaret Yeteneklerinin Kullanım Hızında %# artış
+841|Savaş Silahlarının Nitelik Gereksinimlerinde %# azalma
+842|Maksimum Kaçınma Şansı %#'dir
+843|Maksimum Fiziksel Hasar Azaltma %#'dir
+844|Yakın zamanda Kritik Vuruş yaptıysan Meta Yetenekler %# artırılmış Enerji kazanır
+845|Meta Yetenekler %# daha fazla Enerji kazanır
+846|Meta Yeteneklerin Rezerve Verimliliğinde %# artış
+847|Minyonlar Fiziksel Hasarın %#'i kadar Kaos Hasarı kazanır
+848|Minyonlar alınan Hasarın %#'ini Can olarak telafi eder
+849|Minyonlar %# daha hızlı Dirilir
+850|Tüm Minyonların Yoldaşsa Minyonlar %# daha hızlı Dirilir
+851|Minyonların Sersemletme Birikiminde %# artış
+852|Minyonlar Komut Yetenekleriyle %# artırılmış Hasar verir
+853|Minyonlar, Varlığındaki her farklı Kalıcı Minyon türü için Komut Yetenekleriyle %# artırılmış Hasar verir
+854|Minyonlar %# artırılmış Fiziksel Hasar verir
+855|Yakın zamanda Kritik Vuruş yaptılarsa Minyonların Hareket Hızında %# artış
+856|Minyonlar maksimum Canlarının %#'i kadar Ek maksimum Enerji Kalkanı kazanır
+857|Minyonların vuruşta Solma uygulama şansı %#
+858|Minyonların Komut Yetenekleri için bekleme süresi geri kazanım hızında %# artış
+859|Minyonların Kritik Hasar Bonusunda %# artış
+860|Minyonların Can Geri Kazanım hızında %# azalma
+861|Minyonlar Yıldırım Direncine +%# kazanır
+862|Minyonlar Maksimum Soğuk Direncine +%# kazanır
+863|Minyonlar Maksimum Ateş Direncine +%# kazanır
+864|Minyonlar Maksimum Yıldırım Direncine +%# kazanır
+865|Ateş Direnci değiştiricileri değerlerinin %#'i kadar Soğuk ve Yıldırım Direnci de verir
+866|Maksimum Ateş Direnci değiştiricileri Maksimum Soğuk ve Yıldırım Direnci de verir
+867|Doğal Hiddet kaybı yoktur
+868|Doğal Mana Yenilenmesi yoktur
+869|Bekleme süreli Anlık olmayan Yetenekler +# Bekleme Kullanımına sahiptir
+870|Uyguladığın Nekrotik olmayan Zehrin sona erdikten sonra # saniyelik ölçeklenemez süreyle Nekrotik Zehir olarak yeniden uygulanma şansı %#
+871|Sunu Yeteneklerinin Etki Alanında %# artış
+872|Yakın zamanda oluşturulmuş Sunulara hasar verilemez
+873|Düşmanları Dondurduğunda Soğumuş Zemin oluşturursun
+874|Açılış Darbeleri %# artırılmış Hasar verir
+875|Açılış Darbelerinin Kritik Hasar Bonusunda %# artış
+876|Küre Yeteneklerinin Limitine +#
+877|Şişe kullandığında Varlığındaki müttefik Bitkileri Aşırı Büyütürsün
+878|Savuşturma Zayıflatması +# saniye daha sürer
+879|Savuşturmanın Sersemletme Birikiminde %# artış
+880|Sürekli Güçlendirmeler %# daha az Rezerve eder
+881|Zırhtan gelen Fiziksel Hasar Azaltma, toplam Zırh ve Kaçınma Derecene göre hesaplanır
+882|Vuruşlarla Fiziksel Hasar Şanslıdır
+883|Sabitlenmiş düşmanlar eylem yapamaz
+884|Bitkilerin anında Aşırı Büyüme şansı %#
+885|Uyguladığın Zehirler Hasarı %# daha hızlı verir
+886|Her Hiddet için vuruşlardan gelen Can Kaybının %#'ini önlersin, en fazla %#; ¶ o kadar Can bunun yerine # saniye boyunca kaybedilir
+887|Saptırılan Kritik Vuruşlardan gelen Hasarın +%#'ini önlersin
+888|Atış Hasarı Sabitlenme biriktirir
+889|Atışlar Zırhı Tamamen Kırılmış düşmanları delip geçer
+890|Atışlar Ağır Sersemletilmiş Düşmanlara %# artırılmış Hasar verir
+891|Atışlar hareketlerinin ilk # metresindeki hedeflere %# daha fazla vuruş hasarı verir; bu, gidilen mesafeyle azalarak # metreden sonra %#'e iner
+892|Atışlar hareketlerinin ilk # metresindeki hedeflere %# daha fazla vuruş hasarı verir; bu, gidilen mesafeyle artarak # metreden sonra %#'e çıkar
+893|Son sekiz saniyede Yakın Dövüş vuruşu yaptıysan Atışların Çatallanma şansı %#
+894|#m'den uzaktaki Düşmanlara karşı Atışların Kritik Hasar Bonusunda %# artış
+895|Güç yükü tüketen Dövüş Sopası Yetenekleri ek bir Güç yükü tüketmiş sayılır
+896|Kalkan Kaldırma vuruşta Savuşturulmuş uygular
+897|Kritik Vuruşla bir Düşman öldürdüğünde # Mana geri kazanırsın
+898|Savaş Narası kullandığında maksimum Can ve Mananın %#'ini geri kazanırsın
+899|Tüketilen her Dayanıklılık yükü için maksimum Canın %#'ini geri kazanırsın
+900|Son # saniyede Can Şişesi kullandıysan Öldürmede maksimum Canın %#'ini geri kazanırsın
+901|Kanayan bir Düşmanı öldürünce maksimum Canın %#'ini geri kazanırsın
+902|Minyonlarından biri Dirildiğinde maksimum Canın %#'ini geri kazanırsın
+903|Nadir veya Eşsiz bir Düşmanı Ağır Sersemlettiğinde maksimum Canın %#'ini geri kazanırsın
+904|Bir Sunu oluşturduğunda maksimum Canın %#'ini geri kazanırsın
+905|Sancak yerleştirdiğinde maksimum Canın %#'ini geri kazanırsın
+906|Nekrotik Zehirden etkilenen düşmanları öldürünce maksimum Mananın %#'ini geri kazanırsın
+907|Güç yükü tükettiğinde maksimum Mananın %#'ini geri kazanırsın
+908|Sancak yerleştirdiğinde maksimum Mananın %#'ini geri kazanırsın
+909|Saniyede # Karanlık yenilersin
+910|Sersemletildiğinde # saniye boyunca maksimum Canın %#'ini yenilersin
+911|Yakın zamanda Kalıntı topladıysan saniyede maksimum Canın %#'ini yenilersin
+912|Kuşatılmışken saniyede maksimum Canın %#'ini yenilersin
+913|Hasar Veren bir Durum Etkisi altındayken saniyede maksimum Canın %#'ini yenilersin
+914|Hareketsizken saniyede maksimum Canın %#'ini yenilersin
+915|Totemin varken saniyede maksimum Canın %#'ini yenilersin
+916|Yakın zamanda Kalıntı topladıysan saniyede maksimum Mananın %#'ini yenilersin
+917|Saniyede maksimum Canın %#'i kadar Mana yenilersin
+918|Kalıntılar %# daha uzaktan toplanabilir
+919|Oluşturduğun Kalıntıların etkisinde %# artış
+920|Can Şişesi kullandığında üzerindeki Kanamayı kaldırır
+921|Mana Şişesi kullandığında üzerindeki Soğumayı kaldırır
+922|Can Şişesi kullandığında üzerindeki Bozulmuş Kanı kaldırır
+923|Mana Şişesi kullandığında üzerindeki Tutuşmayı kaldırır
+924|Savaş Narası attığında Tutuşmayı kaldırır
+925|Can Şişesi kullandığında üzerindeki Zehri kaldırır
+926|Mana Şişesi kullandığında üzerindeki Şoku kaldırır
+927|# saniye Odaklandıktan sonra bir Laneti kaldırır
+928|Mana Şişesi kullandığında üzerindeki bir Laneti kaldırır
+929|Sancak yerleştirdiğinde üzerindeki tüm Hasar Veren Durum Etkilerini kaldırır
+930|Tekrarlanabilir Saldırıların bir kez daha Tekrarlanma şansı %#
+931|Nadir ve Eşsiz düşmanlara karşı Zayıflıkları Açığa Çıkarırsın
+932|Ruha +#
+933|Kum Disklerinin Etki Alanında %# artış
+934|Kum Disklerinin Etki Alanında %# azalma
+935|Mühürlü Yeteneklerin Mühür kazanma sıklığında %# artış
+936|Bir Savaş Çetesiyle geçirdiğin zamandan öğrendiğin bir Yetenek seç ¶ Seçilen Yetenekle ilişkili bir pasif setini etkinleştirir
+937|Yeni Pasif Yetenekleri açığa çıkarmak için bir Savaş Çetesi seç
+938|Gençliğinde öğrendiğin zekice bir numara seç
+939|Karaltıların maksimum Canında %# artış
+940|Şekil Değiştirme Yeteneklerinin Yetenek Etki Süresinde %# artış
+941|Şoklayan vuruşların # metre yarıçaptaki düşmanları da Şoklama şansı %#
+942|Uğursuz Mücevher Yuvası
+943|Yetenekler Silah Setinden bağımsız olarak Kombo biriktirip saklayabilir
+944|Yetenekler maksimum Görkemlerinin iki katına kadar depolayabilir
+945|Isı tüketen Yetenekler Hasarın %#'i kadar Ek Ateş hasarı kazanır
+946|Yetenekler tüketilen her Kombo için %# artırılmış Hasar verir, en fazla %#
+947|Yetenekler Bağlı her Kırmızı Destek Taşı için %# artırılmış Hasar verir
+948|Varlığındaki her Nadir veya Eşsiz canavar için Yetenekler her # saniyede # Görkem kazanır
+949|Yetenekler Temel Mana Bedeline eşit bir Temel Can Bedeli kazanır
+950|Yeteneklerin Elemental Aşılamaları kaldırmayıp yine de tüketmiş sayılma şansı %#
+951|Yeteneklerin Bağlı her Mavi Destek Taşı için Kritik Vuruş Şansında %# artış
+952|Yeteneklerin Bağlı her Yeşil Destek Taşı için Yetenek Hızında %# artış
+953|Yetenekler Komboyu %# daha yavaş kaybeder
+954|Karanlık tüketen Yetenekler %# artırılmış miktarda Karanlık tüketmiş sayılır
+955|Totemlerin kullandığı Yetenekler %# daha fazla Yetenek Hızına sahiptir
+956|Hazırdayken kullanılan Yetenekler Hasarın %#'i kadar Ek Fiziksel Hasar kazanır
+957|Hazırdayken kullanılan Yeteneklerin Etki Alanında %# artış
+958|Hazırdayken kullanılan Yeteneklerin Kanama Etki Gücünde %# artış
+959|Hazırdayken kullanılan Yeteneklerin Kritik Hasar Bonusunda %# artış
+960|Hazırdayken kullanılan Yeteneklerin Sömürü miktarında %# artış
+961|Çarpma Yeteneklerinin Etki Alanında %# artış
+962|Kendi kullandığın Çarpma Yeteneklerinin Artçı Şok Etki Alanında %# artış
+963|Büyücülük Koruması Bariyeri vuruşlardan gelen Fiziksel ve Kaos Hasarını da alabilir
+964|Büyü Yeteneklerinin Etki Alanında %# artış
+965|Büyü Yeteneklerinin Etki Alanında %# azalma
+966|Totemlerin kullandığı Büyülerin Büyü kullanma hızında %# artış
+967|Büyüler Hasarın %#'i kadar ek Kaos Hasarı kazanır
+968|Geyikler her sıçrayışta %# daha fazla hasar verir
+969|Geyikler her sıçrayışta %# daha fazla Şok Etki Gücüne sahiptir
+970|Sersemletme Eşiği Can yerine Enerji Kalkanının %#'ine göre hesaplanır
+971|Bir Yakın Dövüş vuruşunu başarıyla Savuşturmak sonraki Atış Saldırına %# artırılmış hasar verir
+972|Bir Atış vuruşunu başarıyla Savuşturmak sonraki Yakın Dövüş Saldırına %# artırılmış Hasar verir
+973|Yakın zamanda öldürülen her Düşman için Kılıç Yeteneklerinin Etki Alanında %# artış, en fazla %#
+974|Hazır Duruştan kullanılan Kılıç Yeteneklerinin Yankılanma şansı %#
+975|Kirleticin varken vuruşlardan -# Fiziksel Hasar alırsın
+976|Canavar Evcilleştirme Eşsiz Canavarları yakalayabilir ¶ En fazla bir Eşsiz Evcil Canavar çağrılı olabilir
+977|Lanetlediğin hedeflerin Can Yenilenme Hızında %# azalma
+978|Hedefler aynı anda Zehirlerinden +# tanesinden etkilenebilir
+979|Hedefler aynı anda Soğutmalarından ikisinden etkilenebilir
+980|Hedefler aynı anda Şoklarından ikisinden etkilenebilir
+981|Elektrik Çarptırdığın hedefler Şoklanır
+982|Geçici Minyon Yeteneklerinin çağrılan Minyon Limitine +#
+983|Nadir veya Eşsiz bir Düşmanı Ağır Sersemlettikten sonra # saniye içinde kullandığın sonraki Saldırı Atasal Güçlendirilir
+984|Savaş Narası kullandıktan sonra kendin yaptığın sonraki Ateş Büyüsü Atasal Güçlendirilir
+985|Diken Hasarının Düşman Zırhını yok sayma şansı %#
+986|Toteme sahipken kaos direncine +%#
+987|Totemler saniyede maksimum Canlarının %#'ini yeniler
+988|Totemler Canları #'a indikten # saniye sonra ölür
+989|Totemler tüm Maksimum Elemental Dirençlere +%# kazanır
+990|Totemler yalnızca sen bir Saldırı Atışı ateşlediğinde Yetenek kullanır
+991|Totemlerin Eylem Hızı temel değerin altına düşürülemez
+992|Totem Çağırdığında Atasal Ruhları tetiklersin
+993|Yakın Dövüş Kritik Vuruşunda Elemental İfadeyi tetiklersin
+994|Büyülerle Kritik Vuruşta Elemental Fırtınayı tetiklersin
+995|Eşsiz Evcil Canavarlar her # saniyede değişen rastgele Azmeri Ruhları tarafından ele geçirilir
+996|Eşsiz Evcil Canavarların hareket hızında %# artış
+997|Solmamış düşmanlar Varlığına girdiklerinde # saniye Soldurulur
+998|Mana Şişesi kullanmak Şişenin geri kazanım miktarının %#'i kadar # saniye Koruma verir
+999|Canlı Geyikler düşmanlara doğru sıçrar
+1000|Savaş Naraları Düşmanları Güçten Düşürür
+1001|Savaş Naraları ek bir Saldırıyı Kuvvetlendirir
+1002|Savaş Naraları Cesetleri patlatarak Canlarının %#'i kadar Fiziksel Hasar verir
+1003|Savaş Naraları kullanıldığında Bekleme Sürelerini harcamaz
+1004|Savaş Naralarının # ek Saldırıyı Kuvvetlendirme şansı %#
+1005|Savaş Naralarının en az # Gücü vardır
+1006|Savaş Narası Yeteneklerinin Etki Alanında %# artış
+1007|Bir Sancak sona erdiğinde o Sancak için gereken Görkemin %#'ini geri kazanırsın
+1008|Bir Yük Tükettiğinde # Soğuk Dalgası kazanmak için Elemental Dalgayı tetiklersin
+1009|Bir Yük Tükettiğinde # Ateş Dalgası kazanmak için Elemental Dalgayı tetiklersin
+1010|Bir Yük Tükettiğinde # Yıldırım Dalgası kazanmak için Elemental Dalgayı tetiklersin
+1011|İnsan formuna döndüğünde, Şekil Değiştirmiş kaldığın her saniye için # saniyeliğine Büyü Hasarında %# artış kazanırsın, en fazla %#
+1012|Onura Bağlı olduğunda # saniye rastgele hasar vermeyen bir Tapınak güçlendirmesi kazanırsın
+1013|Bir Karaltı oluşturduğunda tüm Güç yüklerini tüketip tüketilen her Güç yükü için ek bir Karaltı oluşturursun
+1014|Kombo kazandığında ek bir Kombo kazanırsın
+1015|Hem Sarn Şampiyonu hem Theopolis Şampiyonu olduğunda bunun yerine # saniye Arena Ustası olursun
+1016|Mana düşük değilken sen ve Varlığındaki Müttefikler Kutsal Olmayan Kudrete sahip olursunuz
+1017|Solma ayrıca düşmanların verdiği Hasarda %# azalmaya neden olur
+1018|Yeteneklerin hiddet bedeline +#
+1019|Karaltılarının aldığı hasarın %#'ini Can olarak telafi edersin
+1020|Senin ve Alev Bekçinin Yakın Dövüş vuruşları birbirinize Alev Eğitimi verir
+1021|Kaçış Yuvarlanması yaparken Soğumadan etkilenmezsin
+1022|Düşman Zırhını #'ın altına kırabilirsin
+1023|Hedeflere +# Maksimum Saplama uygulayabilirsin
+1024|Elektrik Çarpamaz
+1025|Yakın zamanda Sersemletildiysen Hafif Sersemletilemezsin
+1026|Gizem Akınına sahipsin
+1027|Varlığında Kör edilmiş bir düşman varken Çalınmış Görüşe sahipsin
+1028|Ruhun yoktur ¶ Temel Maksimum Gece Muhafızı #'dir ¶ Seviye başına Maksimum Gece Muhafızına +# ¶ Hasar alarak Enerji Kalkanı veya Can kaybedeceksen, mümkünse bunun yerine o kadar Gece Muhafızı Rezerve edilir ¶ Gece Muhafızı Rezervi # saniye sürer
+1029|Kan Zeminin düşmanlara Kan Ateşi uygular; saniyede maksimum Canlarının %#'i kadar Bozulmuş Kan kazanırlar
+1030|Soğutmaların hedefleri en fazla %# yavaşlatabilir
+1031|Lanet Süresinin %#'i dolduysa Lanetlerinin Etkisinde %# artış
+1032|Yakın zamanda başarıyla Savuşturduysan Ağır Sersemletme birikimin %# daha hızlı boşalır
+1033|Vuruşlarından Ağır Sersemletilmiş Düşmanlar Kaçınamaz
+1034|Enerji Kalkanın varken Canın değişemez
+1035|Minyonların Devasadır
+1036|Karaltıların Spektraldir
+1037|Can Şişesi kullandıktan sonra sonraki Darbe Yeteneğin vampirik olarak güçlendirilir
+1038|Hızın Yavaşlatmalardan etkilenmez
+1039|Zekâya +#
+1040|• Uygulanan saplanmalar spektraldir

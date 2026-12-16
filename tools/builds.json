@@ -1,0 +1,487 @@
+{
+ "lich": {
+  "cls": "Witch",
+  "targets": [
+   [
+    "Emboldening Lead",
+    0
+   ],
+   [
+    "Growing Swarm",
+    1
+   ],
+   [
+    "Restless Dead",
+    1
+   ],
+   [
+    "Open Mind",
+    2
+   ],
+   [
+    "Crystalline Flesh",
+    2
+   ],
+   [
+    "Profane Commander",
+    2
+   ],
+   [
+    "Relentless Fallen",
+    3
+   ],
+   [
+    "Lord of Horrors",
+    3
+   ],
+   [
+    "Right Hand of Darkness",
+    3
+   ],
+   [
+    "Enhanced Barrier",
+    4
+   ],
+   [
+    "Melding",
+    4
+   ],
+   [
+    "Pure Energy",
+    4
+   ],
+   [
+    "Dampening Shield",
+    4
+   ],
+   [
+    "Heavy Buffer",
+    4
+   ]
+  ]
+ },
+ "infernalist": {
+  "cls": "Witch",
+  "targets": [
+   [
+    "Emboldening Lead",
+    0
+   ],
+   [
+    "Growing Swarm",
+    1
+   ],
+   [
+    "Restless Dead",
+    1
+   ],
+   [
+    "Profane Commander",
+    2
+   ],
+   [
+    "Lord of Horrors",
+    2
+   ]
+  ]
+ },
+ "spiritwalker": {
+  "cls": "Huntress",
+  "targets": [
+   [
+    "Blur",
+    1
+   ],
+   [
+    "Bond of the Wolf",
+    1
+   ],
+   [
+    "Bond of the Cat",
+    1
+   ],
+   [
+    "Bond of the Ape",
+    2
+   ],
+   [
+    "Bond of the Mamba",
+    2
+   ],
+   [
+    "Easy Going",
+    2
+   ],
+   [
+    "Trusted Kinship",
+    2
+   ],
+   [
+    "Unspoken Bond",
+    3
+   ],
+   [
+    "Long Distance Relationship",
+    3
+   ],
+   [
+    "Captivating Companionship",
+    3
+   ],
+   [
+    "Bond of the Owl",
+    4
+   ],
+   [
+    "Sic 'Em",
+    4
+   ],
+   [
+    "Nourishing Ally",
+    4
+   ],
+   [
+    "Enhanced Reflexes",
+    4
+   ],
+   [
+    "Beastial Skin",
+    4
+   ],
+   [
+    "Spectral Ward",
+    4
+   ],
+   [
+    "Chaos Inoculation",
+    5
+   ]
+  ]
+ },
+ "varashta": {
+  "cls": "Sorceress",
+  "targets": [
+   [
+    "Emboldening Lead",
+    0
+   ],
+   [
+    "Chronomancy",
+    1
+   ],
+   [
+    "Gigantic Following",
+    2
+   ],
+   [
+    "Lord of Horrors",
+    2
+   ],
+   [
+    "Growing Swarm",
+    3
+   ],
+   [
+    "Restless Dead",
+    3
+   ],
+   [
+    "Crystalline Flesh",
+    3
+   ],
+   [
+    "Chaos Inoculation",
+    5
+   ],
+   [
+    "Patient Barrier",
+    5
+   ]
+  ]
+ },
+ "chayula": {
+  "cls": "Monk",
+  "targets": [
+   [
+    "Mindful Awareness",
+    0
+   ],
+   [
+    "Pure Energy",
+    1
+   ],
+   [
+    "Dampening Shield",
+    1
+   ],
+   [
+    "Melding",
+    2
+   ],
+   [
+    "Enhanced Barrier",
+    2
+   ],
+   [
+    "Relentless Fallen",
+    2
+   ],
+   [
+    "Lord of Horrors",
+    2
+   ],
+   [
+    "Profane Commander",
+    3
+   ],
+   [
+    "Crystalline Flesh",
+    3
+   ],
+   [
+    "Necrotised Flesh",
+    3
+   ],
+   [
+    "Vile Mending",
+    3
+   ],
+   [
+    "The Soul Meridian",
+    4
+   ],
+   [
+    "Spectral Ward",
+    4
+   ],
+   [
+    "Heavy Buffer",
+    4
+   ],
+   [
+    "Mind Over Matter",
+    4
+   ]
+  ]
+ },
+ "shaman": {
+  "cls": "Druid",
+  "targets": [
+   [
+    "Bastion of the Forest",
+    0
+   ],
+   [
+    "Natural Essence",
+    0
+   ],
+   [
+    "Emboldening Lead",
+    1
+   ],
+   [
+    "Restless Dead",
+    1
+   ],
+   [
+    "Comradery",
+    1
+   ],
+   [
+    "Crystalline Flesh",
+    2
+   ],
+   [
+    "Growing Swarm",
+    2
+   ],
+   [
+    "Lord of Horrors",
+    2
+   ],
+   [
+    "Profane Commander",
+    3
+   ],
+   [
+    "Relentless Fallen",
+    3
+   ],
+   [
+    "Dead can Dance",
+    3
+   ],
+   [
+    "Chaos Inoculation",
+    4
+   ],
+   [
+    "Pure Energy",
+    4
+   ]
+  ]
+ },
+ "smith": {
+  "cls": "Warrior",
+  "targets": [
+   [
+    "Relentless",
+    0
+   ],
+   [
+    "Deadly Swarm",
+    0
+   ],
+   [
+    "Mentorship",
+    1
+   ],
+   [
+    "Commanding Rage",
+    1
+   ],
+   [
+    "Emboldening Lead",
+    2
+   ],
+   [
+    "Restless Dead",
+    2
+   ],
+   [
+    "Hard to Kill",
+    2
+   ],
+   [
+    "Crystalline Flesh",
+    3
+   ],
+   [
+    "Lord of Horrors",
+    3
+   ],
+   [
+    "Growing Swarm",
+    3
+   ],
+   [
+    "Profane Commander",
+    4
+   ],
+   [
+    "Living Death",
+    4
+   ],
+   [
+    "Holy Protector",
+    4
+   ]
+  ]
+ },
+ "tactician": {
+  "cls": "Mercenary",
+  "targets": [
+   [
+    "Hard to Kill",
+    0
+   ],
+   [
+    "Relentless",
+    0
+   ],
+   [
+    "Mass Rejuvenation",
+    1
+   ],
+   [
+    "Sturdy Ally",
+    1
+   ],
+   [
+    "Desperate Times",
+    2
+   ],
+   [
+    "Deadly Swarm",
+    2
+   ],
+   [
+    "Emboldening Lead",
+    3
+   ],
+   [
+    "Restless Dead",
+    3
+   ],
+   [
+    "Lord of Horrors",
+    3
+   ],
+   [
+    "Crystalline Flesh",
+    4
+   ],
+   [
+    "Profane Commander",
+    4
+   ],
+   [
+    "Living Death",
+    4
+   ]
+  ]
+ },
+ "pathfinder": {
+  "cls": "Ranger",
+  "targets": [
+   [
+    "Life from Death",
+    0
+   ],
+   [
+    "Bond of the Cat",
+    1
+   ],
+   [
+    "Unspoken Bond",
+    1
+   ],
+   [
+    "Long Distance Relationship",
+    2
+   ],
+   [
+    "Nourishing Ally",
+    2
+   ],
+   [
+    "Sic 'Em",
+    2
+   ],
+   [
+    "Bond of the Owl",
+    3
+   ],
+   [
+    "Nurturing Guardian",
+    3
+   ],
+   [
+    "Trusted Kinship",
+    3
+   ],
+   [
+    "The Noble Wolf",
+    4
+   ],
+   [
+    "Bond of the Wolf",
+    4
+   ],
+   [
+    "Mindful Awareness",
+    4
+   ]
+  ]
+ }
+}

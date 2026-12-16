@@ -1,0 +1,350 @@
+0|Bir Komut Yeteneği kullandığında rastgele bir Kalıcı Minyonu diriltme şansı %#
+1|Son # saniyede harcanan her Karanlık için Körlük etkisinde %# artış, en fazla %#
+2|Son # saniyede harcanan her Karanlık için Kaos Hasarında %# artış, en fazla %#
+3|Çatlakların bir kez daha dallanması için %# aşan şans
+4|Ek bir Çatlak oluşturmak için %# aşan şans
+5|Bir Komut Yeteneği kullandığında Kuklacı yükü kazanmak için %# aşan şans
+6|Kendi kullandığın Topuz Çarpma Yeteneklerinin artçı şok yaratması için %# aşan şans
+7|Kendi kullandığın Şekil Değiştirme Çarpma Yeteneklerinin artçı şok yaratması için %# aşan şans
+8|Çarpma Yeteneklerinin artçı şok yaratması için %# aşan şans
+9|Kendi kullandığın Çarpma Yeteneklerinin artçı şok yaratması için %# aşan şans
+10|Bir düşmanı hareketsiz bıraktığında, düşman Gücü başına Dağın Öğretileri kazanmak için %# aşan şans, en fazla # ¶ Vurulduğunda ya da Dağın Öğretilerinden yararlanan bir Saldırı kullandığında bir Dağ Öğretisi kaybedersin
+11|Uyguladığın Donmanın, canavar Gücü başına kaldırılmadan önce +# kez daha Tüketilebilir olması için %# aşan şans
+12|Zehirli Düşmanlara karşı Saldırıların vuruşta %# şansla Sakatlar
+13|Kırılmış Zemindeki Düşmanlara uygulanan Kanamanın Şiddetli olması için %# şans
+14|Sana vuran Düşmanların hasarının Şanssız olması için %# şans
+15|Öldürdüğün Düşmanların %# şansla patlayıp ¶ maksimum canlarının %#'i kadar Fiziksel Hasar vermesi ¶ Ölümsüzlere ve İblislere karşı şans iki katıdır
+16|Yıldırım Yeteneklerinin bir kez daha zincirleme yapması için %# şans
+17|Atışların sana #m mesafedeki Düşmanları delip geçmesi için %# şans
+18|Tetikleme yeteneklerinin harcanan Enerjinin yarısını iade etmesi için %# şans
+19|Bir Düşmandaki Şoku tükettiğinde onu yeniden uygulama şansı %#
+20|Düşmanları Şokladığında Şoklu Zemin oluşturma şansı %#
+21|Öldürdüğün düşmanlardaki her Durum Etkisi başına Tuzaklarının bekleme süresinden bir kullanım kazanma şansı %#
+22|Vuruşta Hiddet kazanacaksan bunun yerine maksimum Hiddetine kadar kazanma şansı %#
+23|Saldırılarla vurduğun hedeflerdeki Kanamayı Şiddetlendirme şansı %#
+24|Vuruşlardan Ölümden Kaçınma şansı %#
+25|Odaklanırken Sersemletilmekten kaçınma şansı %#
+26|Kanayan Düşmanları vuruşlarla Geri Savurma şansı %#
+27|Zehirli olmayan Düşmanlara karşı vuruşta Zehirleme şansı %#
+28|Bir Düşman öldürdüğünde tüm Canını Geri Kazanma şansı %#
+29|Hedefteki her Nekrotik Zehir başına vuruşta # saniyeliğine Soldurma şansı %#
+30|Pusu Hançer Yetenekleriyle vuruşta # saniyeliğine Soldurma şansı %#
+31|Ek bir Kalıntı oluşturma şansı %#
+32|Bir Komut yeteneği kullandığında Ölümsüzlük Arkonu kazanma şansı %#
+33|Baltalarla Öldürücü Darbede Amansız Hücum kazanma şansı %#
+34|Karaltıların öldüğünde Güç yükü kazanma şansı %#
+35|Mana Şişesi kullandığında rastgele bir Elemental Aşılama kazanma şansı %#
+36|Cesetleri Tüketirken yok etmeme şansı %#
+37|Bir Elemental Aşılama topladığında aynı türden ¶ ek bir Elemental Aşılama kazanma şansı %#
+38|Coşku yükü kazandığında ek bir Coşku yükü kazanma şansı %#
+39|Güç yükü kazandığında ek bir Güç yükü kazanma şansı %#
+40|Dayanıklılık yükü kazandığında ek bir Dayanıklılık yükü kazanma şansı %#
+41|Yakın zamanda Sersemletildiysen %# daha hızlı enerji kalkanı dolumu başlangıcı
+42|Canın Dolu değilken %# daha hızlı enerji kalkanı dolumu başlangıcı
+43|Şekil Değiştirmişken %# daha hızlı enerji kalkanı dolumu başlangıcı
+44|Bir Arkon güçlendirmesinin etkisindeyken %# daha hızlı enerji kalkanı dolumu başlangıcı
+45|Doğal Hiddet kaybı %# daha erken başlar
+46|Son # saniyede Can Şişesi kullandıysan İsabet Derecesinde %# artış
+47|Çift kuşandığında İsabet Derecesinde %# artış
+48|Şekil Değiştirmişken İsabet Derecesinde %# artış
+49|Hareket ederken İsabet Derecesinde %# artış
+50|Yakın Dövüş Silahlarıyla İsabet Derecesinde %# artış
+51|Tek Elli Yakın Dövüş Silahlarıyla İsabet Derecesinde %# artış
+52|Mızraklarla İsabet Derecesinde %# artış
+53|Çift Elli Yakın Dövüş Silahlarıyla İsabet Derecesinde %# artış
+54|Kuşatılmışken Durum Etkisi ve Sersemletme Eşiğinde %# artış
+55|Son # saniyede Tutuşturduğun her Düşman için Saldırıların Etki Alanında %# artış, en fazla %#
+56|Yakın zamanda Çift Elli Yakın Dövüş Silahıyla bir Düşmanı Sersemlettiysen Etki Alanında %# artış
+57|Atasal Güçlendirilmiş Saldırıların Etki Alanında %# artış
+58|Çift Elli Yakın Dövüş Silahı kuşanırken Etki Alanında %# artış
+59|Gizem Akını varken Etki Alanında %# artış
+60|Bir Totemin varken Etki Alanında %# artış
+61|Varlığındaki her Çağrılmış Totem için Zırh ve Kaçınma Derecesinde %# artış
+62|Can düşükken Zırh ve Kaçınma Derecesinde %# artış
+63|Sömürürken Zırh ve Kaçınma Derecesinde %# artış
+64|Yakın zamanda vurulduysan Zırhta %# artış
+65|Yakın zamanda vurulmadıysan Zırhta %# artış
+66|Yakın zamanda bir Düşmana Yakın Dövüş Saldırısıyla vurduysan Zırhta %# artış
+67|Son # saniyede Dayanıklılık yükü tükettiysen Zırhta %# artış
+68|Tutuşmuşken Zırhta %# artış
+69|Kuşatılmışken Zırhta %# artış
+70|Odaklanırken Zırh, Kaçınma ve Enerji Kalkanında %# artış
+71|Dövüş Sopası kuşanırken Zırh, Kaçınma ve Enerji Kalkanında %# artış
+72|Yoldaşın Varlığındayken Zırh, Kaçınma ve Enerji Kalkanında %# artış
+73|Saldırı Alan Hasarında %# artış
+74|Dövüş Sopası kuşanırken Saldırı Etki Alanında %# artış
+75|Saldırı Soğuk Hasarında %# artış
+76|Sakatlanmış Düşmanlara karşı Saldırı Hasarında %# artış
+77|Nadir veya Eşsiz Düşmanlara karşı Saldırı Hasarında %# artış
+78|Varlığındaki her Minyon için Saldırı Hasarında %# artış, en fazla %#
+79|Son # saniyede kullandığın her farklı Anlık olmayan Büyü için Saldırı Hasarında %# artış
+80|Yakın zamanda Hayvan formuna girdiysen Saldırı Hasarında %# artış
+81|Yakın zamanda Ağır Sersemletildiysen Saldırı Hasarında %# artış
+82|Yakın zamanda Büyü kullandıysan Saldırı Hasarında %# artış
+83|Kuşanılmış Kalkandaki her # Eşya Zırhı ve Kaçınması için Saldırı Hasarında %# artış
+84|Varlığındaki her Çağrılmış Totem için Saldırı Hasarında %# artış
+85|Kuşatılmışken Saldırı Hasarında %# artış
+86|Hareket ederken Saldırı Hasarında %# artış
+87|Canın Doluyken Saldırı Hasarında %# artış
+88|Can düşükken Saldırı Hasarında %# artış
+89|Varlığında bir Müttefikin varken Saldırı Hasarında %# artış
+90|Hiç Can Şişesi kullanımın kalmamışken Saldırı Hasarında %# artış
+91|Saldırı Fiziksel Hasarında %# artış
+92|Yakın zamanda başarıyla Savuşturduysan Saldırı Hızında %# artış
+93|Son # saniyede Şişe kullandıysan Saldırı Hızında %# artış
+94|Her # Çeviklik için Saldırı Hızında %# artış, en fazla %#
+95|# metre içindeki her Düşman için Saldırı Hızında %# artış
+96|Kuşatılmışken Saldırı Hızında %# artış
+97|Gürzlerle Saldırı Hızında %# artış
+98|Tek Elli Silahlarla Saldırı Hızında %# artış
+99|Yakın zamanda öldürülen her Düşman için Kılıçlarla Saldırı Hızında %# artış, en fazla %#
+100|Yakın zamanda Totem çağırdıysan Saldırı ve Büyü kullanma hızında %# artış
+101|Elemental Yeteneklerle Saldırı ve Büyü kullanma hızında %# artış
+102|Yıldırım Yetenekleriyle Saldırı ve Büyü kullanma hızında %# artış
+103|Balista Kritik Hasar Bonusunda %# artış
+104|Balista hareketsizlik birikiminde %# artış
+105|Balista hasarında %# artış
+106|Kuşatılmışken Engelleme şansında %# artış
+107|Cıvata Hızında %# artış
+108|Son sekiz saniyede kullandığın her farklı Büyü için Büyü kullanma hızında %# artış
+109|Yakın zamanda Saldırdıysan Büyü kullanma hızında %# artış
+110|Son # saniyede Mana Şişesi kullandıysan Büyü kullanma hızında %# artış
+111|Soğumuşken Büyü kullanma hızında %# artış
+112|Yakın zamanda bir Engelleme Yeteneğiyle bir vuruşu Engellediysen Engelleme Şansında %# artış
+113|Sınırlandırılmış Kaos Direncinin her %#'i için Zamanla Kaos Hasarında %# artış
+114|Veba Elçisinin etkisindeyken Kaos Hasarında %# artış
+115|Bomba Yeteneklerinin bekleme süresi geri kazanım hızında %# artış
+116|Saldırıların Bedel Verimliliğinde %# artış
+117|Totemlerin kullandığı Yeteneklerin Bedel Verimliliğinde %# artış
+118|Kanayan Düşmanlara karşı Kritik Hasar Bonusunda %# artış
+119|Canı Düşük Düşmanlara karşı Kritik Hasar Bonusunda %# artış
+120|Yakın zamanda Varlığından çıkmış Düşmanlara karşı Kritik Hasar Bonusunda %# artış
+121|Zırhı Tamamen Kırılmış Düşmanlara karşı Kritik Hasar Bonusunda %# artış
+122|Tetikte olan Düşmanlara karşı Kritik Hasar Bonusunda %# artış
+123|Sersemletilmiş Düşmanlara karşı Kritik Hasar Bonusunda %# artış
+124|Eşsiz Düşmanlara karşı Kritik Hasar Bonusunda %# artış
+125|Saldırı Hasarı için Kritik Hasar Bonusunda %# artış
+126|Son # saniyede Sabitlediğin her Düşman için Kritik Hasar Bonusunda %# artış, en fazla %#
+127|Son # saniyede Güç yükü tükettiysen Kritik Hasar Bonusunda %# artış
+128|Yakın zamanda Güç yükü kazandıysan Kritik Hasar Bonusunda %# artış
+129|Pusu Yetenekleriyle Kritik Hasar Bonusunda %# artış
+130|Arbaletlerle Kritik Hasar Bonusunda %# artış
+131|Canı Düşük hedeflere karşı Kritik Vuruş Şansında %# artış
+132|İnfaz Darbesi Eşiğinde %# artış
+133|Hareketsiz bırakılmış Düşmanlara karşı İnfaz Darbesi Eşiğinde %# artış
+134|Nadir veya Eşsiz Düşmanlara karşı İnfaz Darbesi Eşiğinde %# artış
+135|Sersemlemiş (Daze) Düşmanlara karşı Hasarda %# artış
+136|Tetikte olan Düşmanlara karşı Hasarda %# artış
+137|Hareketsiz bırakılmış Düşmanlara karşı Hasarda %# artış
+138|Şekil Değiştirmişken Hareketsiz bırakılmış Düşmanlara karşı Hasarda %# artış
+139|Son # saniyede tetiklenen her Tehlike için Hasarda %# artış, en fazla %#
+140|Yakın zamanda kullandığın her farklı Savaş Narası için Hasarda %# artış
+141|Yakın zamanda attığın her Savaş Narası için Hasarda %# artış
+142|Düşmandaki her Elemental Durum Etkisi türü için Hasarda %# artış
+143|Yakın zamanda bir Ceset Tükettiysen Hasarda %# artış
+144|Yakın zamanda Hazır Duruşta bir yetenek kullandıysan Hasarda %# artış
+145|Yakın zamanda bir Yetenek Tetiklediysen Hasarda %# artış
+146|Son # saniyede Coşku yükü tükettiysen Hasarda %# artış
+147|Son # saniyede Kritik Vuruş yaptıysan Hasarda %# artış
+148|Son # saniyede hasar veren bir Durum Etkisi uyguladıysan Hasarda %# artış
+149|Yakın zamanda Kanayan bir Düşman öldürdüysen Hasarda %# artış
+150|Son # saniyede Can Şişesi kullandıysan Hasarda %# artış
+151|Son # saniyede vuruşların Saplama çıkardıysa Hasarda %# artış
+152|Varlığında Gömülü bir Bıçak varken Hasarda %# artış
+153|Bir Elçinin etkisindeyken Hasarda %# artış
+154|Varlığında en az # Gömülü Bıçak varken Hasarda %# artış
+155|Pusu Yetenekleriyle Hasarda %# artış
+156|Son # saniyede ateşlenen her Mühimmat türü için Arbaletlerle Hasarda %# artış
+157|Yanan Düşmanlara karşı vuruşlarla Hasarda %# artış
+158|Durum Etkisi altındaki Düşmanlara karşı vuruşlarla Hasarda %# artış
+159|Elemental Durum Etkisi altındaki Düşmanlara karşı vuruşlarla Hasarda %# artış
+160|Canı Düşük Düşmanlara karşı vuruşlarla Hasarda %# artış
+161|Sabitlenmiş Düşmanlara karşı vuruşlarla Hasarda %# artış
+162|Tek Elli Yakın Dövüş Silahlarıyla Hasarda %# artış
+163|Kalkan Yetenekleriyle Hasarda %# artış
+164|Saldırı Hasarını Engelleme Şansının her %#'i için Kalkan Yetenekleriyle Hasarda %# artış
+165|Çift Elli Yakın Dövüş Silahlarıyla Hasarda %# artış
+166|Sersemletme (Daze) Süresinde %# artış
+167|Uygulanan Çürümede %# artış
+168|Saptırma Derecesinde %# artış
+169|Son # saniyede Can Şişesi kullandıysan Saptırma Derecesinde %# artış
+170|Kuşatılmışken Saptırma Derecesinde %# artış
+171|Hareket ederken Saptırma Derecesinde %# artış
+172|Yavaşlatılmış Düşmanlara uyguladığın Zehirlerin Süresinde %# artış
+173|Her Kuklacı yükünün Süresinde %# artış
+174|Kuklacı Etkisinde %# artış
+175|Yuvadaki Mücevherden kazanılan bonusların Etkisinde %# artış
+176|İşaret Yeteneklerinin Etkisinde %# artış
+177|Elektrik Çarpması Birikiminde %# artış
+178|Şoklanmış Düşmanlara karşı Elektrik Çarpması Birikiminde %# artış
+179|Elektrik Çarpması Süresinde %# artış
+180|Yakın zamanda Hayvan formuna girdiysen Elemental Durum Etkisi Uygulamada %# artış
+181|Yakın zamanda bir Düşmanı Soğuttuysan Elemental Hasarda %# artış
+182|Yakın zamanda bir Düşmanı Tutuşturduysan Elemental Hasarda %# artış
+183|Yakın zamanda bir Düşmanı Şokladıysan Elemental Hasarda %# artış
+184|Şekil Değiştirmişken Elemental Hasarda %# artış
+185|Son # saniyede Şişe kullandıysan Saldırı Yetenekleriyle Elemental Hasarda %# artış
+186|Elemental Aşılama süresinde %# artış
+187|Şekil Değiştirmişken Enerji Kalkanı Dolum Hızında %# artış
+188|Kuşanılmış Miğferden gelen Enerji Kalkanında %# artış
+189|Son # saniyede Enerji Kalkanı Dolumu başladıysa Kaçınma Derecesinde %# artış
+190|Yakın zamanda Gizliliğin bozulduysa Kaçınma Derecesinde %# artış
+191|Yakın zamanda vurulmadıysan Kaçınma Derecesinde %# artış
+192|Yakın zamanda Kaçış Yuvarlanması yaptıysan Kaçınma Derecesinde %# artış
+193|Son # saniyede Can Şişesi kullandıysan Kaçınma Derecesinde %# artış
+194|Savuştururken Kaçınma Derecesinde %# artış
+195|Koşarken Kaçınma Derecesinde %# artış
+196|Kuşatılmışken Kaçınma Derecesinde %# artış
+197|Enerji Kalkanın varken Kaçınma Derecesinde %# artış
+198|Maruziyet Etkisinde %# artış
+199|Son # saniyede Dayanıklılık yükü tükettiysen Ateş Hasarında %# artış
+200|Tutuşmuşken Ateş Hasarında %# artış
+201|Yanıcılık Etki Gücünde %# artış
+202|Tetikte olan Düşmanları öldürünce kazanılan Şişe Yükünde %# artış
+203|Kuvvetlendirilmiş Saldırılarla Donma Birikiminde %# artış
+204|Bomba Etki Alanında %# artış
+205|Bomba Hasarında %# artış
+206|Bomba Patlama Süresinde %# artış
+207|Tehlike Etki Alanında %# artış
+208|Tehlike Süresinde %# artış
+209|Tehlike hareketsizlik birikiminde %# artış
+210|Aksatma Süresinde %# artış
+211|Hareketsizlik Birikiminde %# artış
+212|Pusu Yetenekleriyle Hareketsizlik Birikiminde %# artış
+213|Yapılara karşı hareketsizlik birikiminde %# artış
+214|Hedefteki her Nekrotik Zehir için Saplama Etki Gücünde %# artış, en fazla %#
+215|Kırılmış Zemin Süresinde %# artış
+216|Yeteneklerin Can Bedelinde %# artış
+217|Kazanılan Can Şişesi Yükünde %# artış
+218|Yoldaşın Varlığındayken Can Geri Kazanım Hızında %# artış
+219|Can düşükken kullanılan Şişelerden Can Geri Kazanımında %# artış
+220|Eksik Rezerve edilmemiş Canın her %#'i için Can Geri Kazanım hızında %# artış
+221|Hareket ederken Can Yenilenme Hızında %# artış
+222|Can düşükken Can Yenilenme Hızında %# artış
+223|Hareketsizken Can Yenilenme Hızında %# artış
+224|Son # saniyede Can Şişesi kullandıysan Can Yenilenme hızında %# artış
+225|Son # saniyede tetiklenen her Tehlike için Can Yenilenme hızında %# artış, en fazla %#
+226|Tutuşmuşken Can Yenilenme hızında %# artış
+227|Şekil Değiştirmişken Can Yenilenme hızında %# artış
+228|Aktif bir Tılsımın varken Şişelerden Can ve Mana Geri Kazanımında %# artış
+229|Varlığındaki her Minyon için Can ve Mana Yenilenme Hızında %# artış, en fazla %#
+230|Varlığında en az # Gömülü Bıçak varken Yıldırım Hasarında %# artış
+231|İşaretlenmiş Düşmanlara uyguladığın Durum Etkilerinin Etki Gücünde %# artış
+232|Hedeflerdeki her Saplama için uyguladığın Lanetlerin Etki Gücünde %# artış, en fazla %#
+233|Uyguladığın Hasar Veren Durum Etkilerinin Etki Gücünde %# artış
+234|Sersemletme (Daze) Etki Gücünde %# artış
+235|Zehirli düşmanlara karşı Tutuşma Etki Gücünde %# artış
+236|Büyülerle uygulanan Saplamaların Etki Gücünde %# artış
+237|Kritik Vuruşlarla uyguladığın Hasar Vermeyen Durum Etkilerinin Etki Gücünde %# artış
+238|Zehirli olmayan hedeflere uyguladığın Zehrin Etki Gücünde %# artış
+239|Hedefteki her Saplama için uyguladığın Zehrin Etki Gücünde %# artış
+240|Varlığındaki her Gömülü Bıçak için uyguladığın Şokun Etki Gücünde %# artış
+241|Kritik Vuruşlarla uyguladığın Şokun Etki Gücünde %# artış
+242|Her # maksimum Mana için verdiğin Kutsal Olmayan Kudret güçlendirmelerinin Etki Gücünde %# artış
+243|Son # saniyede Mana Şişesi kullandıysan ¶ Saldırıların Mana Bedel Verimliliğinde %# artış
+244|Odaklanma Yeteneklerinin Mana Bedel Verimliliğinde %# artış
+245|Komut Yeteneklerinin Mana Bedel Verimliliğinde %# artış
+246|İşaretlerin Mana Bedel Verimliliğinde %# artış
+247|Totemlerin kullandığı Yeteneklerin Mana Bedel Verimliliğinde %# artış
+248|Mana düşükken Mana Bedel Verimliliğinde %# artış
+249|Kazanılan Mana Şişesi Yükünde %# artış
+250|Son # saniyede Mana Şişesi kullandıysan Mana Geri Kazanım Hızında %# artış
+251|Yakın zamanda bir Düşmanı Şokladıysan Mana Yenilenme Hızında %# artış
+252|Şekil Değiştirmişken Mana Yenilenme Hızında %# artış
+253|Mana düşük değilken Mana Yenilenme Hızında %# artış
+254|Canın Doluyken Mana Yenilenme Hızında %# artış
+255|Son # saniyede tetiklenen her Tehlike için Mana Yenilenme hızında %# artış, en fazla %#
+256|Gizlilikteyken Mana Yenilenme hızında %# artış
+257|En az # Kırmızı Destek Taşı yuvadaysa Maksimum Canda %# artış
+258|En az # Mavi Destek Taşı yuvadaysa Maksimum Manada %# artış
+259|Yakın Dövüş Saldırı Hızında %# artış
+260|Ağır Sersemletilmiş düşmanlara karşı Yakın Dövüş Hasarında %# artış
+261|Hareketsiz bırakılmış Düşmanlara karşı Yakın Dövüş Hasarında %# artış
+262|# metre içindeki hedeflere vuruşlarla Yakın Dövüş Hasarında %# artış
+263|Kuşatılmışken Mızraklarla Yakın Dövüş Hasarında %# artış
+264|En az iki farklı aktif Sunun varken Minyon Hasarında %# artış
+265|Hareket ederken Yetenek kullanmaktan gelen Hareket Hızı Cezasında %# artış
+266|Son # saniyede yaptığın her Engelleme için Hareket Hızında %# artış
+267|En az # Yeşil Destek Taşı yuvadaysa Hareket Hızında %# artış
+268|Yakın zamanda bir Düşmanı Sabitlediysen Hareket Hızında %# artış
+269|Yakın zamanda başarıyla Savuşturduysan Hareket Hızında %# artış
+270|Yakın zamanda bir İşaret kullandıysan Hareket Hızında %# artış
+271|Çift kuşandığında Hareket Hızında %# artış
+272|Koşarken Hareket Hızında %# artış
+273|Kuşatılmışken Hareket Hızında %# artış
+274|Varlığında Açık Zayıflığı olan bir düşman varken Hareket Hızında %# artış
+275|Gizlilikteyken Hareket Hızında %# artış
+276|Enerji Kalkanın varken Hareket Hızında %# artış
+277|Aktif bir Tılsımın varken Hareket Hızında %# artış
+278|Savuşturma Zayıflatma Süresinde %# artış
+279|Savuşturma Zayıflatma Etki Gücünde %# artış
+280|Savuşturma Hasarında %# artış
+281|Savuşturma Vuruş Etki Alanında %# artış
+282|Savuşturma Menzilinde %# artış
+283|Varlığındaki her Kör Edilmiş Düşman için Fiziksel Hasarda %# artış
+284|Şekil Değiştirmişken Fiziksel Hasarda %# artış
+285|Kan Elçisinin etkisindeyken Fiziksel Hasarda %# artış
+286|Sabitlenme Süresinde %# artış
+287|Yakın zamanda uyguladığın her Zehir için Zehir Süresinde %# artış, en fazla %#
+288|Varlık Etki Alanında %# artış
+289|#m içinde Düşman yokken Mızraklarla Atış Hasarında %# artış
+290|Büyü Yetenekleri için Atış Hızında %# artış
+291|Hançer kuşanırken Atış Hızında %# artış
+292|Atış Sersemletme Birikiminde %# artış
+293|Varlığındaki her Gömülü Bıçak için Hiddet etkisinde %# artış
+294|Minyon Yeteneklerinin Rezerve Verimliliğinde %# artış
+295|Ekipmanındaki her Put için Yeteneklerin Rezerve Verimliliğinde %# artış
+296|Minyon olmayan Yeteneklerin Rezerve Verimliliğinde %# artış
+297|Kum Diski Menzilinde %# artış
+298|Karaltı süresinde %# artış
+299|Elektrik Çarpmış Düşmanlara karşı Şok Şansında %# artış
+300|Bitki Yetenekleri için Yetenek Etki Süresinde %# artış
+301|Son # saniyede Dondurduğun her Düşman için Yetenek Etki Süresinde %# artış, en fazla %#
+302|Yetenek Hızında %# artış
+303|Son # saniyede Coşku yükü tükettiysen Yetenek Hızında %# artış
+304|Varlığında Açık Zayıflığı olan bir düşman varken Yetenek Hızında %# artış
+305|Odaklanma Yetenekleriyle Yetenek Hızında %# artış
+306|Büyü Alan Hasarında %# artış
+307|Son # saniyede kullandığın her farklı Anlık olmayan Saldırı için Büyü Hasarında %# artış
+308|Yakın zamanda bir Minyon öldürüldüyse Büyü Hasarında %# artış
+309|Yakın zamanda İnsan formuna döndüysen Büyü Hasarında %# artış
+310|Yakın zamanda bir Elemental Aşılama tükettiysen Büyü Hasarında %# artış
+311|Son # saniyede Mana Şişesi kullandıysan Büyü Hasarında %# artış
+312|Savaş Silahı kuşanırken Büyü Hasarında %# artış
+313|Gizem Akını varken Büyü Hasarında %# artış
+314|Can bedelli Büyülerle Büyü Hasarında %# artış
+315|Yeteneklerin Ruh Rezerve Verimliliğinde %# artış
+316|Sersemletme Birikiminde %# artış
+317|# metre içindeki düşmanlara karşı Sersemletme Birikiminde %# artış
+318|Yakın Dövüş Hasarıyla Sersemletme Birikiminde %# artış
+319|Dövüş Sopalarıyla Sersemletme Birikiminde %# artış
+320|Kuvvetlendirilmiş Saldırılar sırasında Sersemletme Eşiğinde %# artış
+321|Yakın zamanda bir Düşmanın sana her vuruşu için Sersemletme Eşiğinde %# artış, en fazla %#
+322|Yakın zamanda her Sersemletilişin için Sersemletme Eşiğinde %# artış
+323|Yakın zamanda Sersemletildiysen Sersemletme Eşiğinde %# artış
+324|Odaklanırken Sersemletme Eşiğinde %# artış
+325|Şekil Değiştirmişken Sersemletme Eşiğinde %# artış
+326|Canın Doluyken Sersemletme Eşiğinde %# artış
+327|Yakın zamanda Hayvan formuna girdiysen Sersemletme birikiminde %# artış
+328|Şekil Değiştirmişken Sersemletme birikiminde %# artış
+329|Kuşatılma Etki Alanında %# artış
+330|Diken Kritik Hasar Bonusunda %# artış
+331|Yakın zamanda Engellediysen Diken hasarında %# artış
+332|Totem Yerleştirme menzilinde %# artış
+333|Savaş Narası Süresinde %# artış
+334|Savaş Narası Hızında %# artış
+335|Sömürülen Can miktarında %# artış
+336|Son # saniyede Can Şişesi kullandıysan Sömürülen Can miktarında %# artış
+337|Şekil Değiştirmişken Sömürülen Can miktarında %# artış
+338|Kuşanılmış Sadaktan kazanılan bonuslarda %# artış
+339|Kuşanılmış Yüzük ve Kolyelerden kazanılan bonuslarda %# artış
+340|Şok şansında %# artış
+341|Maruziyetli Düşmanlara karşı Durum Etkisi uygulama şansında %# artış
+342|Nadir veya Eşsiz Düşmanlara karşı Durum Etkisi uygulama şansında %# artış
+343|Atışlarla Durum Etkisi uygulama şansında %# artış
+344|İblislere karşı hasarda %# artış
+345|Ölümsüz düşmanlara karşı hasarda %# artış
+346|Eşsiz düşmanlara karşı vuruşlarla hasarda %# artış
+347|Maruziyetli düşmanlara karşı Durum Etkilerinin süresinde %# artış
+348|Canavarlar (Beast) üzerindeki Durum Etkilerinin süresinde %# artış
+349|Lanetli düşmanlara uyguladığın Durum Etkilerinin süresinde %# artış
