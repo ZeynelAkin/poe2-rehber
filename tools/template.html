@@ -170,6 +170,7 @@ ol.places .act2{color:var(--gold);font-size:14px}
 .amap svg{display:block;width:100%;height:auto}.amap .an{cursor:pointer}.amap .an:focus{outline:none}.amap .an:hover circle.bd,.amap .an:focus-visible circle.bd{stroke:#fff;stroke-width:3}.amap .an.sel circle.bd{stroke:#5fd0b8;stroke-width:4}.amap .an.done circle.bd{opacity:.45}
 .amap text{font-family:"Alegreya Sans",sans-serif;fill:#ece3d0;font-size:20px}.amap .cp{fill:#6b5a44;font:700 13px Cinzel,serif}
 #suplinks a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:8px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;margin:0 8px 8px 0}#suplinks a:hover{filter:brightness(1.15)}
+#now .nwrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:14px}.nbox{background:var(--pn);border:1px solid var(--ln);border-radius:12px;padding:14px}.nbox.warnb{border-color:#8a5a2a;background:#241a12}.nk{font-size:13px;color:var(--teal);margin-bottom:4px}.ngems{display:grid;gap:6px;margin-top:8px}.nlv{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.nlv input{width:84px;min-height:44px;font:700 22px Cinzel,serif;text-align:center;background:var(--pn2);color:var(--ink);border:1px solid var(--ln);border-radius:8px}.nlv button{min-width:44px;min-height:44px;font:700 22px Cinzel,serif;background:var(--pn2);color:var(--ink);border:1px solid var(--ln);border-radius:8px;cursor:pointer}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .mechs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;align-items:start}.mechs details{background:var(--pn);border:1px solid var(--ln);border-radius:12px;padding:0}
 .mechs summary{cursor:pointer;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:44px}.mechs summary::-webkit-details-marker{display:none}
@@ -183,7 +184,7 @@ ol.places .act2{color:var(--gold);font-size:14px}
 <body>
 
 <nav class="scroll" aria-label="Bölümler">
-  <a href="#top">Sınıf seç</a><a href="#tool">Aşama aşama</a><a href="#route">Pasif ağaç</a><a href="#best">Son hal</a><a href="#places">Yerler</a><a href="#asc">Yükseliş</a><a href="#gear">Ekipman</a><a href="#spirit">Ruh</a><a href="#tips">İpuçları</a><a href="#camp">Kampanya haritası</a><a href="#perm">Kalıcı ödüller</a><a href="#atlas">Atlas (endgame)</a><a href="#mech">Harita mekanikleri</a><a href="#compare">Karşılaştır</a><a href="#src">Kaynaklar</a>
+  <a href="#top">Sınıf seç</a><a href="#now">Şimdi ne yapmalıyım</a><a href="#tool">Aşama aşama</a><a href="#route">Pasif ağaç</a><a href="#best">Son hal</a><a href="#places">Yerler</a><a href="#asc">Yükseliş</a><a href="#gear">Ekipman</a><a href="#spirit">Ruh</a><a href="#tips">İpuçları</a><a href="#camp">Kampanya haritası</a><a href="#perm">Kalıcı ödüller</a><a href="#atlas">Atlas (endgame)</a><a href="#mech">Harita mekanikleri</a><a href="#compare">Karşılaştır</a><a href="#src">Kaynaklar</a>
 </nav>
 
 <header class="band" id="top">
@@ -241,6 +242,14 @@ ol.places .act2{color:var(--gold);font-size:14px}
     </div>
   </div>
 </header>
+
+<section id="now" class="band" style="background:#120d0b">
+  <div class="in">
+    <h2>Şimdi ne yapmalıyım?</h2>
+    <div class="nlv"><label for="nlv" class="mut">Karakter seviyen</label><button id="nminus" aria-label="Seviyeyi azalt">−</button><input id="nlv" type="number" min="1" max="100" inputmode="numeric"><button id="nplus" aria-label="Seviyeyi artır">+</button><span class="sm mut">Seçili build için. Kampanya ve ağaçta işaretlediklerine göre güncellenir.</span></div>
+    <div class="nwrap" id="nowc" aria-live="polite"></div>
+  </div>
+</section>
 
 <section id="tool" class="band">
   <div class="in">
