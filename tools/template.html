@@ -178,13 +178,44 @@ ol.places .act2{color:var(--gold);font-size:14px}
 .dots{display:flex;gap:3px}.dots i{width:9px;height:9px;border-radius:50%;background:#3b3129}.dots i.on{background:var(--red)}
 .tiers td:first-child{font:700 15px Cinzel,serif;color:var(--gold)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#craft .cflow{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch}
+.cfs{display:flex;gap:8px;align-items:center;background:#1a1620;border:1px solid #2e2836;border-radius:8px;padding:6px 10px;min-width:150px;flex:1}
+.cfs b{display:block;font-size:13px}.cfs small{color:#a99;font-size:12px}
+.cfa{align-self:center;color:#7a6a5a}
+canvas.ci{width:34px;height:34px;flex:none}
+.crules{margin:0;padding-left:18px}.crules li{margin:4px 0;font-size:14px}
+#cbench dl{margin:0}#cbench dt{font-weight:700;margin-top:8px}#cbench dt small{color:#a99;font-weight:400}#cbench dd{margin:2px 0 0 0;font-size:14px}
+.cpicks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.cpk{display:flex;gap:8px;align-items:center;background:#16131b;border-radius:8px;padding:6px 8px;cursor:pointer}
+.cpk b{font-size:14px}.cpk small{display:block;color:#a99;font-size:12px}
+.crec{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;align-items:start}
+.crec details{background:#15121a;border:1px solid #2a2430;border-radius:10px;padding:8px 12px}
+.crec summary{cursor:pointer;font-weight:700}.crec summary small{color:#a99;font-weight:400;margin-left:6px}
+.crec ol{padding-left:0;list-style:none;margin:8px 0}.crec li{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:14px}
+.crec li b{display:block;font-size:13px;color:#e8c98a}
+.crec details:target,.crec details.hl{border-color:#c9a45c}
+.ctools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:8px 0}
+.ctools input[type=search]{flex:1;min-width:220px;padding:8px 10px;border-radius:8px;border:1px solid #3a3240;background:#120f16;color:inherit}
+.ctabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.ctabs button{background:#1a1620;border:1px solid #2e2836;color:inherit;border-radius:16px;padding:4px 12px;cursor:pointer;font-size:13px}
+.ctabs button[aria-selected=true]{background:#c9a45c;color:#1a1208;border-color:#c9a45c}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px;align-items:start}
+.cit{background:#15121a;border:1px solid #2a2430;border-radius:8px;padding:8px;cursor:pointer}
+.cit .h{display:flex;gap:8px;align-items:center}
+.cit .h b{font-size:14px}.cit .h small{display:block;color:#988;font-size:11px}
+.cit .tp{font-size:13px;color:#e8c98a;margin-top:6px}
+.cit .ds{font-size:13px;margin-top:6px;color:#cfc4b8;display:none}
+.cit.op .ds{display:block}.cit .ds div{margin:2px 0}.cit .ds .pr2{color:#988}
+.cit.mn{border-color:#4a6a3a}
+.ctag{font-size:10px;background:#2f4a26;color:#cfe8bf;border-radius:4px;padding:1px 5px;margin-left:4px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 
 <nav class="scroll" aria-label="Bölümler">
-  <a href="#top">Sınıf seç</a><a href="#now">Şimdi ne yapmalıyım</a><a href="#tool">Aşama aşama</a><a href="#route">Pasif ağaç</a><a href="#best">Son hal</a><a href="#places">Yerler</a><a href="#asc">Yükseliş</a><a href="#gear">Ekipman</a><a href="#spirit">Ruh</a><a href="#tips">İpuçları</a><a href="#camp">Kampanya haritası</a><a href="#perm">Kalıcı ödüller</a><a href="#atlas">Atlas (endgame)</a><a href="#mech">Harita mekanikleri</a><a href="#compare">Karşılaştır</a><a href="#src">Kaynaklar</a>
+  <a href="#top">Sınıf seç</a><a href="#now">Şimdi ne yapmalıyım</a><a href="#tool">Aşama aşama</a><a href="#route">Pasif ağaç</a><a href="#best">Son hal</a><a href="#places">Yerler</a><a href="#asc">Yükseliş</a><a href="#gear">Ekipman</a><a href="#craft">Zanaat</a><a href="#spirit">Ruh</a><a href="#tips">İpuçları</a><a href="#camp">Kampanya haritası</a><a href="#perm">Kalıcı ödüller</a><a href="#atlas">Atlas (endgame)</a><a href="#mech">Harita mekanikleri</a><a href="#compare">Karşılaştır</a><a href="#src">Kaynaklar</a>
 </nav>
 
 <header class="band" id="top">
@@ -356,12 +387,33 @@ ol.places .act2{color:var(--gold);font-size:14px}
         <h3 id="gtitle">Bu build'e özel parçalar</h3>
         <div class="scroll">
         <table class="stack">
-          <thead><tr><th>Slot</th><th>Kampanya</th><th>Endgame</th></tr></thead>
+          <thead><tr><th>Slot</th><th>Kampanya</th><th>Endgame</th><th>Nasıl yapılır</th></tr></thead>
           <tbody id="slots"></tbody>
         </table>
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="craft" class="band" style="background:#0d0b0f">
+  <div class="in">
+    <h2>Eşya geliştirme ve zanaat</h2>
+    <p class="mut">Kürelerin ne yaptığı, malzemeler, adım adım üretim tarifleri ve build'ine uygun parçalar. Simgeye tıklayınca oyundaki açıklamanın tamamı açılır.</p>
+    <div class="card"><h3>Eşya nadirliği: adım adım</h3><div class="cflow" id="cflow"></div></div>
+    <div class="grid2" style="margin-top:14px">
+      <div class="card"><h3>Bilmen gereken kurallar</h3><ul class="crules" id="crules"></ul></div>
+      <div class="card"><h3>Tezgâhlar ve yerler</h3><div id="cbench"></div></div>
+    </div>
+    <div class="card" style="margin-top:14px"><h3 id="cpickt">Bu build için önerilen malzemeler</h3><div class="cpicks" id="cpicks"></div></div>
+    <h3 style="margin-top:22px">Üretim tarifleri</h3>
+    <div class="crec" id="crec"></div>
+    <h3 style="margin-top:22px">Tüm küreler ve malzemeler</h3>
+    <div class="ctools"><input id="cq" type="search" placeholder="Ara: kaos, direnç, minyon, Exalted…" aria-label="Malzeme ara"><label class="sm"><input type="checkbox" id="cmin"> yalnızca minyonla ilgili</label></div>
+    <div class="ctabs" id="ctabs" role="tablist"></div>
+    <div class="cgrid" id="cgrid"></div>
+    <div style="text-align:center;margin-top:10px"><button class="btn" id="cmore" hidden>Daha fazla göster</button></div>
+    <p class="mut sm" style="margin-top:10px">Türkçe adlar ve açıklamalar oyunun Türkçe verisinden (PoE2DB). Bazı yeni 1.0 eşyalarının çevirisi oyunda henüz İngilizce. Üstün/Kusursuz Asil, Yüce ve Kaos'taki 35/50 seviye sınırı tek kaynaktan.</p>
   </div>
 </section>
 

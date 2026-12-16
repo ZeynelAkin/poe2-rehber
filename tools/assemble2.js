@@ -29,4 +29,6 @@ fs.mkdirSync(path.join(out, 'icons'), { recursive: true }); fs.mkdirSync(path.jo
 let n = 0; for (const en in GD) if (GD[en].ic) { const src = path.join(d, 'icons', GD[en].ic); if (fs.existsSync(src)) fs.copyFileSync(src, path.join(out, 'icons', GD[en].ic)); n++; }
 fs.copyFileSync(d + '/treedata/compact2.json', path.join(out, 'data', 'tree.json'));
 fs.copyFileSync(d + '/treedata/treeicons.json', path.join(out, 'data', 'treeicons.json'));
+fs.copyFileSync(d + '/craftdata/craft.json', path.join(out, 'data', 'craft.json'));
+fs.copyFileSync(d + '/craftdata/crafticons.json', path.join(out, 'data', 'crafticons.json'));
 console.log('index', src.length, 'GD', Object.keys(GD).length, 'icons', n);
